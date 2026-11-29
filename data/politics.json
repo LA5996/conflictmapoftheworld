@@ -1,7 +1,49 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "note": "",
  "items": [
+  {
+   "id": "twn-local",
+   "title": "Taiwan local elections: DPP gains, KMT keeps Taipei",
+   "type": "election",
+   "region": "Asia",
+   "where": "Taiwan",
+   "lon": 121.0,
+   "lat": 23.7,
+   "date": "2026-11-28",
+   "summary": "In local elections on 28 November, the governing DPP won 10 of 22 city and county leadership races, up from five in 2022, including Taichung. The opposition KMT won 11, keeping Taipei, New Taipei and Taoyuan.",
+   "src": [
+    [
+     "Taiwan News, 28 Nov 2026",
+     "https://www.taiwannews.com.tw/news/6482209"
+    ],
+    [
+     "Al Jazeera, 28 Nov 2026",
+     "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+    ]
+   ]
+  },
+  {
+   "id": "esp-election",
+   "title": "Spain votes in snap general election",
+   "type": "upcoming",
+   "region": "Europe",
+   "where": "Spain",
+   "lon": -3.7,
+   "lat": 40.4,
+   "date": "2026-11-29",
+   "summary": "Spain held a snap general election on 29 November, called by Prime Minister Pedro Sánchez after a housing bill failed. Turnout was well above 2023 levels, and polls suggested the PP and Vox together could win a majority. Results were expected late on election night.",
+   "src": [
+    [
+     "France 24, 29 Nov 2026",
+     "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+    ],
+    [
+     "Anadolu, 29 Nov 2026",
+     "https://www.aa.com.tr/en/europe/voter-turnout-exceeds-45-in-spains-snap-general-elections/4142121"
+    ]
+   ]
+  },
   {
    "id": "usa-midterms",
    "title": "Democrats win US midterm elections",

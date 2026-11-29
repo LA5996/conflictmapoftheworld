@@ -1,7 +1,49 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "note": "",
  "items": [
+  {
+   "id": "mmr-moebye",
+   "title": "Airstrike hits wedding venue in Myanmar",
+   "type": "attack",
+   "region": "Asia",
+   "where": "Moe Bye, Shan–Karenni border, Myanmar",
+   "lon": 97.0,
+   "lat": 19.75,
+   "date": "2026-11-28",
+   "summary": "A military airstrike hit a house where people were preparing a wedding for two displaced people. Witnesses told AFP around 20 were killed; a local rescue group put the toll at 21, including five children.",
+   "src": [
+    [
+     "Arab News (AFP), 28 Nov 2026",
+     "https://www.arabnews.com/world/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses-3014386"
+    ],
+    [
+     "News of Bahrain, 29 Nov 2026",
+     "https://www.newsofbahrain.com/en/article/myanmar-wedding-strike-kills-21"
+    ]
+   ]
+  },
+  {
+   "id": "kwt-drones",
+   "title": "Drone attack kills two Italians in Kuwait",
+   "type": "attack",
+   "region": "Middle East",
+   "where": "Kuwait",
+   "lon": 47.98,
+   "lat": 29.37,
+   "date": "2026-11-26",
+   "summary": "Two Italian technicians working for Rheinmetall were killed when drones struck a Kuwaiti military facility on 26 November. Kuwait and Italy blamed Iran; Iran denied any involvement.",
+   "src": [
+    [
+     "Reuters via US News, 26 Nov 2026",
+     "https://www.usnews.com/news/world/articles/2026-11-26/two-italians-killed-in-iranian-drone-attack-in-kuwait-italy-says"
+    ],
+    [
+     "Al Jazeera, 27 Nov 2026",
+     "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
+    ]
+   ]
+  },
   {
    "id": "ukr-komyshuvakha",
    "title": "Russian bombs hit food bank and shelter",
@@ -11,11 +53,11 @@
    "lon": 35.55,
    "lat": 47.65,
    "date": "2026-11-02",
-   "summary": "Russian forces dropped heavy glide bombs on a food bank and a shelter used by civilians in the Zaporizhzhia region. EUobserver called it the deadliest attack on civilians in terms of casualties since at least 2023.",
+   "summary": "Russian forces dropped heavy glide bombs on a school compound used as an aid hub and shelter in the Zaporizhzhia region. When rescue work ended two weeks later, Ukraine’s interior minister said 72 people had been killed and four were still missing.",
    "src": [
     [
-     "EUobserver, Nov 2026",
-     "https://euobserver.com/247163/details-emerge-of-russian-atrocity-dropping-three-tonne-bombs-on-civilians-at-food-bank-and-shelter-ukraine-battlefield-update-day-1715/"
+     "Kyiv Independent, Nov 2026",
+     "https://kyivindependent.com/komyshuvakha-rescue-operation-cease-two-weeks-after-russian-strike-72-dead-4-still-missing/"
     ]
    ]
   },

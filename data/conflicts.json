@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-29",
  "note": "",
  "items": [
   {
@@ -12,16 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
-     "ISW assessment, 12 Nov 2026",
-     "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-november-12-2026"
+     "RFE/RL, 28 Nov 2026",
+     "https://www.rferl.org/a/ukraine-black-sea-ceasefire-russia-shipping-exports/33907217.html"
     ],
     [
-     "Al Jazeera, 13 Nov 2026",
-     "https://aljazeera.com/news/2026/11/13/russias-demands-come-from-different-reality-as-war-efforts-stagnates"
+     "HNGN, 29 Nov 2026",
+     "https://www.hngn.com/articles/273991/20261129/zelensky-backs-front-line-ceasefire-542-drones-target-moscow.htm"
+    ],
+    [
+     "The Conversation, 12 Nov 2026",
+     "https://theconversation.com/ukraine-peace-talks-end-with-no-breakthrough-but-europe-may-be-set-to-return-from-the-cold-296207"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "US–Ukraine–Russia talks in Abu Dhabi in November brought no breakthrough: Moscow still demands the parts of four Ukrainian regions it has not captured. Russia keeps up mass drone and missile strikes on Ukraine’s energy grid, while Ukraine strikes Russian oil refineries.",
+   "summary": "Russia and Ukraine traded some of the war’s largest drone attacks on 28–29 November: Russia said it downed 1,246 Ukrainian drones one night and 1,017 the next, while Russian strikes killed civilians in Ukraine. Kyiv has proposed a Black Sea ceasefire to protect food exports, and Zelensky said Ukraine would accept a freeze on the current front line. US-brokered talks in Abu Dhabi on 10–11 November ended without a breakthrough.",
    "where": "Europe"
   },
   {
@@ -56,20 +60,16 @@
    "parties": "Military government vs ethnic armed groups and pro-democracy resistance forces",
    "src": [
     [
+     "Malay Mail (AFP), 29 Nov 2026",
+     "https://www.malaymail.com/news/world/2026/11/29/airstrikes-on-wedding-venue-other-sites-kill-at-least-30-in-myanmar/245218"
+    ],
+    [
      "Khaosod English (AP), 10 Nov 2026",
      "https://www.khaosodenglish.com/news/international/2026/11/10/myanmar-army-seizes-key-resistance-headquarters-and-10-bases-held-by-opposition-state-media-says/"
-    ],
-    [
-     "BNI Online, Nov 2026",
-     "https://www.bnionline.net/en/news/resistance-forces-intensify-attacks-directly-challenging-junta-offensives"
-    ],
-    [
-     "Al Jazeera explainer, Mar 2026",
-     "https://www.aljazeera.com/amp/features/2026/3/27/who-is-fighting-in-myanmars-multi-front-civil-war"
     ]
    ],
    "title": "Myanmar civil war",
-   "summary": "The military has regained ground in 2026 and said on 10 November it had captured a resistance headquarters and ten bases in the south. Days later a coalition led by the Karen National Liberation Army took the Thai-border town of Mawdaung. ACLED estimates more than 96,000 deaths.",
+   "summary": "The military has regained ground in 2026, but resistance groups still hold large areas. On 28 November military airstrikes killed at least 30 people, including about 20 at a wedding venue in Moe Bye on the Shan–Karenni border, witnesses told AFP. ACLED estimates more than 100,000 deaths on all sides since the 2021 coup.",
    "where": "Asia"
   },
   {
@@ -82,16 +82,16 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
-     "Long War Journal, 16 Nov 2026",
-     "https://www.fdd.org/analysis/houthis-retake-bab-al-mandeb-and-move-toward-aden/"
+     "ABC News (Australia), 29 Nov 2026",
+     "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420"
     ],
     [
-     "Al Jazeera, 15 Nov 2026",
-     "https://www.aljazeera.com/amp/news/2026/11/15/saudi-led-coalition-intercepts-two-missiles-two-drones-in-riyadh"
+     "The National, 20 Nov 2026",
+     "https://www.thenationalnews.com/news/mena/2026/11/20/saudi-led-coalition-tells-civilians-to-leave-yemens-hodeidah-port-ahead-of-strikes/"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed in September. In mid-November the Houthis retook positions overlooking the Bab al-Mandeb strait and pushed along the southern coast towards Aden, while firing missiles and drones at Saudi Arabia almost daily. More than 340,000 people have been displaced since August.",
+   "summary": "Full-scale fighting resumed in September. Houthi forces have advanced to within about 60 km of Aden, which the Saudi-led coalition calls a red line. In late November the coalition struck Hodeidah port and the Ras Isa fuel terminal, and the Houthis threatened Saudi Red Sea ports including Jeddah while firing missiles at Saudi Arabia.",
    "where": "Middle East"
   },
   {
@@ -104,20 +104,20 @@
    "parties": "United States and Israel vs Iran",
    "src": [
     [
-     "WION timeline, Apr 2026",
-     "https://www.wionews.com/photos/deadlines-destruction-and-diplomacy-a-timeline-of-us-israel-iran-war-1775649800942"
+     "RTÉ, 28 Nov 2026",
+     "https://www.rte.ie/news/middle-east/2026/1128/1600973-us-iran/"
     ],
     [
-     "Iran International, 7 Nov 2026",
-     "https://www.iranintl.com/en/202611070633"
+     "Reuters via US News, 26 Nov 2026",
+     "https://www.usnews.com/news/world/articles/2026-11-26/two-italians-killed-in-iranian-drone-attack-in-kuwait-italy-says"
     ],
     [
-     "Al Jazeera live, 10 Nov 2026",
-     "https://www.aljazeera.com/news/liveblog/2026/11/9/iran-war-live-trump-says-war-effectively-over-iran-demands-surrender"
+     "Gulf News, 29 Nov 2026",
+     "https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026; a ceasefire was agreed on 8 April after 38 days, but no settlement followed. In November the US was enforcing a naval blockade and carried out limited strikes, and Iran said no talks were under way.",
+   "summary": "US and Israeli strikes began on 28 February 2026; an April ceasefire was never turned into a settlement. The US is enforcing a blockade of Iranian ports and on 26 November disabled a ship that had left Bandar Abbas. Kuwait and Italy blamed Iran for a drone strike that killed two Italian technicians in Kuwait the same day, which Tehran denies, and Iran says it will keep the Strait of Hormuz closed until its conditions are met.",
    "where": "Middle East"
   },
   {
@@ -130,16 +130,16 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "Al Jazeera, 18 Nov 2026",
-     "https://www.aljazeera.com/news/2026/11/18/palestinians-flee-refugee-camp-as-israel-begins-operation-in-central-gaza"
+     "Times of Israel live, 28 Nov 2026",
+     "https://www.timesofisrael.com/liveblog-november-28-2026/"
     ],
     [
-     "Saudi Gazette, 18 Nov 2026",
-     "https://saudigazette.com.sa/article/666343/world/trumps-board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action"
+     "Al Jazeera, 18 Nov 2026",
+     "https://www.aljazeera.com/news/2026/11/18/palestinians-flee-refugee-camp-as-israel-begins-operation-in-central-gaza"
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. On 18 November 2026 Israeli forces began their first ground push into central Gaza since the truce, ordering residents to leave, and Trump’s Board of Peace warned the ceasefire could collapse.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. Israeli forces began their first ground push into central Gaza since the truce on 18 November, and on 28 November an Israeli strike in Gaza City killed two people working for Médecins Sans Frontières; MSF said they were watchmen, while Israel said they were militants.",
    "where": "Middle East"
   },
   {
