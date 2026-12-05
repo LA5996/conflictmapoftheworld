@@ -1,7 +1,28 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-05",
  "note": "",
  "items": [
+  {
+   "id": "ukr-kyiv-mall",
+   "title": "Russian strike hits Kyiv shopping centre",
+   "type": "attack",
+   "region": "Europe",
+   "where": "Kyiv, Ukraine",
+   "lon": 30.52,
+   "lat": 50.45,
+   "date": "2026-12-03",
+   "summary": "A Russian strike on a shopping centre in Kyiv on the morning of 3 December killed at least five people and injured dozens. Kyiv held a day of mourning on 4 December.",
+   "src": [
+    [
+     "NPR, 4 Dec 2026",
+     "https://www.npr.org/2026/12/04/nx-s1-6065512/the-news-roundup-for-december-4-2026"
+    ],
+    [
+     "WORLD Radio, 4 Dec 2026",
+     "https://wng.org/podcasts/friday-morning-news-december-4-2026-1796314992"
+    ]
+   ]
+  },
   {
    "id": "mmr-moebye",
    "title": "Airstrike hits wedding venue in Myanmar",
@@ -45,40 +66,6 @@
    ]
   },
   {
-   "id": "ukr-komyshuvakha",
-   "title": "Russian bombs hit food bank and shelter",
-   "type": "attack",
-   "region": "Europe",
-   "where": "Komyshuvakha, Zaporizhzhia region, Ukraine",
-   "lon": 35.55,
-   "lat": 47.65,
-   "date": "2026-11-02",
-   "summary": "Russian forces dropped heavy glide bombs on a school compound used as an aid hub and shelter in the Zaporizhzhia region. When rescue work ended two weeks later, Ukraine’s interior minister said 72 people had been killed and four were still missing.",
-   "src": [
-    [
-     "Kyiv Independent, Nov 2026",
-     "https://kyivindependent.com/komyshuvakha-rescue-operation-cease-two-weeks-after-russian-strike-72-dead-4-still-missing/"
-    ]
-   ]
-  },
-  {
-   "id": "sdn-drones",
-   "title": "RSF drone campaign against power stations",
-   "type": "attack",
-   "region": "Africa",
-   "where": "Across 11 states, Sudan",
-   "lon": 32.5,
-   "lat": 15.6,
-   "date": "2026-11-04",
-   "summary": "A UN report documented 29 drone strikes attributed to the RSF on electricity facilities and fuel stations in 11 Sudanese states between 20 October and 4 November, causing widespread blackouts.",
-   "src": [
-    [
-     "The National, 18 Nov 2026",
-     "https://www.thenationalnews.com/news/mena/2026/11/18/al-burhans-forces-push-towards-rsf-stronghold-as-un-warns-of-sudan-drone-toll/"
-    ]
-   ]
-  },
-  {
    "id": "nga-gwoza",
    "title": "Boko Haram attacks army in southern Borno",
    "type": "insurgent",
@@ -109,23 +96,6 @@
     [
      "Long War Journal, 12 Nov 2026",
      "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
-    ]
-   ]
-  },
-  {
-   "id": "moz-mueda",
-   "title": "Insurgent attacks kill at least 19 in Cabo Delgado",
-   "type": "insurgent",
-   "region": "Africa",
-   "where": "Mueda and Muidumbe districts, Mozambique",
-   "lon": 39.7,
-   "lat": -11.65,
-   "date": "2026-10-31",
-   "summary": "At least 19 people were killed in attacks on villages straddling the Mueda and Muidumbe districts between 21 and 31 October, according to ACLED.",
-   "src": [
-    [
-     "Rio Times (ACLED data), 9 Nov 2026",
-     "https://www.riotimesonline.com/mozambique-cabo-delgado-19-killed-mueda-muidumbe/"
     ]
    ]
   },

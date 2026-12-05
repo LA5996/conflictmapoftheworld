@@ -1,28 +1,7 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-05",
  "note": "Curated items. The map also shows live earthquakes of magnitude 5.5+ from the US Geological Survey.",
  "items": [
-  {
-   "id": "pan-quake",
-   "title": "Magnitude 7.7 earthquake in Panama",
-   "type": "earthquake",
-   "region": "Americas",
-   "where": "Herrera, Los Santos and Veraguas, Panama",
-   "lon": -80.6,
-   "lat": 7.6,
-   "date": "2026-10-09",
-   "summary": "The strongest quake to hit Panama this century damaged hundreds of homes, schools, roads and bridges, followed by more than 200 aftershocks. One death and 27 injuries were reported; the UN counted about 3,700 people in shelters.",
-   "src": [
-    [
-     "DevelopmentAid, Oct 2026",
-     "https://www.developmentaid.org/news-stream/post/211489/panama-earthquake"
-    ],
-    [
-     "Eastern Herald, 14 Oct 2026",
-     "https://easternherald.com/2026/10/14/panama-earthquake-agency-counts-diverge-shelters-schools/"
-    ]
-   ]
-  },
   {
    "id": "ind-arnab",
    "title": "Cyclone Arnab hits India’s east coast",

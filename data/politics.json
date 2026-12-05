@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-05",
  "note": "",
  "items": [
   {
@@ -25,22 +25,22 @@
   },
   {
    "id": "esp-election",
-   "title": "Spain votes in snap general election",
-   "type": "upcoming",
+   "title": "PP and Vox win majority in Spain",
+   "type": "election",
    "region": "Europe",
    "where": "Spain",
    "lon": -3.7,
    "lat": 40.4,
    "date": "2026-11-29",
-   "summary": "Spain held a snap general election on 29 November, called by Prime Minister Pedro Sánchez after a housing bill failed. Turnout was well above 2023 levels, and polls suggested the PP and Vox together could win a majority. Results were expected late on election night.",
+   "summary": "In the 29 November snap election, the conservative PP won 132 seats and the far-right Vox 52, together above the 176 needed for a majority in the 350-seat Congress. Prime Minister Pedro Sánchez’s Socialists won 116 seats; he conceded and stepped down as party leader. PP leader Alberto Núñez Feijóo is expected to become prime minister.",
    "src": [
     [
-     "France 24, 29 Nov 2026",
-     "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+     "TIME, 30 Nov 2026",
+     "https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/"
     ],
     [
-     "Anadolu, 29 Nov 2026",
-     "https://www.aa.com.tr/en/europe/voter-turnout-exceeds-45-in-spains-snap-general-elections/4142121"
+     "ABC News (Australia), 30 Nov 2026",
+     "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054"
     ]
    ]
   },
