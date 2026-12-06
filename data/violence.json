@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "",
  "items": [
+  {
+   "id": "pak-mine-attack",
+   "title": "Militants attack Canadian-run mine in Balochistan",
+   "type": "insurgent",
+   "region": "Asia",
+   "where": "Balochistan, Pakistan",
+   "lon": 63.0,
+   "lat": 29.0,
+   "date": "2026-12-05",
+   "summary": "Gunmen used an explosives-laden vehicle to storm a camp at a Barrick-operated copper and gold project on 5 December. Officials said eight people were killed, including an Australian and two South Africans; the separatist Balochistan Liberation Front claimed the attack, though accounts of the group responsible differed.",
+   "src": [
+    [
+     "CNN via KRDO, 5 Dec 2026",
+     "https://krdo.com/news/national-world/cnn-world/2026/12/05/hostages-including-foreign-nationals-taken-in-pakistan-says-provincial-official/"
+    ],
+    [
+     "NPR via Houston Public Media, 5 Dec 2026",
+     "https://www.houstonpublicmedia.org/npr/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage/"
+    ]
+   ]
+  },
   {
    "id": "ukr-kyiv-mall",
    "title": "Russian strike hits Kyiv shopping centre",
@@ -130,23 +151,6 @@
     [
      "Última Hora (AFP), 16 Nov 2026",
      "https://www.ultimahora.com/ola-de-violencia-deja-100-muertos-en-colombia"
-    ]
-   ]
-  },
-  {
-   "id": "mex-general",
-   "title": "Security forces kill cartel boss near Mexico City",
-   "type": "criminal",
-   "region": "Americas",
-   "where": "Naucalpan, State of Mexico",
-   "lon": -99.24,
-   "lat": 19.48,
-   "date": "2026-11-05",
-   "summary": "Federal forces killed the alleged leader of a criminal group, known as “El General”, in a shootout in Naucalpan. Officials reported 32 arrests in 38 raids the same day.",
-   "src": [
-    [
-     "Rio Times, 6 Nov 2026",
-     "https://www.riotimesonline.com/the-big-read-mexico-6-november-2026/"
     ]
    ]
   }

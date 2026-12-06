@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "Reuters via US News, 5 Dec 2026",
+     "https://www.usnews.com/news/world/articles/2026-12-05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says"
+    ],
+    [
+     "Al Jazeera, 5 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    ],
+    [
      "NPR, 4 Dec 2026",
      "https://www.npr.org/2026/12/04/nx-s1-6065512/the-news-roundup-for-december-4-2026"
-    ],
-    [
-     "ISW assessment, 4 Dec 2026",
-     "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-4-2026"
-    ],
-    [
-     "UA.News, 4 Dec 2026",
-     "https://ua.news/en/war-vs-rf/zelenskii-pogodiv-novi-dalekobiini-udari-po-rosiyi"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russia kept up daytime strikes on Ukrainian cities in early December: a strike on a Kyiv shopping centre on 3 December killed at least five people, and Ukraine’s energy minister said Russia hit energy infrastructure more than 40 times in the first three days of the month. Ukraine continues long-range drone strikes inside Russia. US-brokered talks in Abu Dhabi on 10–11 November ended without a breakthrough.",
+   "summary": "Russian missile and drone attacks overnight and on 5 December killed at least 12 people across Ukraine, Reuters reported, with Kyiv and a critical Dnipro river dam at Kaniv among the targets. President Zelensky warned of a shortage of Patriot interceptors against ballistic missiles. Ukraine continues long-range drone strikes inside Russia, and US-brokered talks in November ended without a breakthrough.",
    "where": "Europe"
   },
   {
@@ -108,20 +108,20 @@
    "parties": "United States and Israel vs Iran",
    "src": [
     [
-     "ISW Iran Update, 4 Dec 2026",
-     "https://www.criticalthreats.org/analysis/iran-update-december-4-2026"
+     "Al Jazeera, 5 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
     ],
     [
-     "Times of Israel live, 4 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-04-2026/"
+     "Times of Israel live, 5 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-05-2026/"
     ],
     [
-     "Khaleej Times live, 4 Dec 2026",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-4-2026"
+     "Straits Daily Brief, 5 Dec 2026",
+     "https://straits.live/briefs/2026-12-05"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026; an April ceasefire never became a settlement. The US is enforcing a blockade of Iranian ports and says it has turned back 163 ships, while Iran has attacked vessels in the Strait of Hormuz and on 4 December said three tankers had hit mines, a claim not independently confirmed. Iran’s president said on 4 December that Iran is ready for dialogue, and Pakistan offered to host talks.",
+   "summary": "US and Israeli strikes began on 28 February 2026, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. On 5 December Iran’s Revolutionary Guards said five tankers using ‘unauthorised routes’ exploded and caught fire east of the strait; the UK maritime agency UKMTO reported three vessels struck near Fujairah. A US F-16 went down near the strait the same week; the pilot was rescued.",
    "where": "Middle East"
   },
   {

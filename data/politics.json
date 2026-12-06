@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "",
  "items": [
   {
@@ -74,15 +74,19 @@
    "lon": 34.9,
    "lat": 31.8,
    "date": "2026-10-27",
-   "summary": "Netanyahu’s Likud is the largest party, but his bloc won 53 of 120 seats against 48 for Gadi Eisenkot’s opposition bloc, with Arab parties holding the balance. Netanyahu remains caretaker prime minister during coalition talks.",
+   "summary": "Netanyahu’s Likud is the largest party, but his bloc won 53 of 120 seats against 48 for Gadi Eisenkot’s opposition bloc, with Arab parties holding the balance. Netanyahu remains caretaker prime minister during coalition talks. After the 27 October vote, President Herzog gave Gadi Eisenkot the mandate to form a government; on 1 December he announced coalition deals with Naftali Bennett and Yair Lapid, and talks with other parties continued ahead of a 6 December deadline.",
    "src": [
     [
      "JNS, final results",
      "https://jns.org/news/israel-news/right-wing-bloc-wins-israeli-election-with-53-seats-likud-emerges-as-largest-party"
     ],
     [
-     "Al-Monitor (Reuters), 28 Oct 2026",
-     "https://www.al-monitor.com/originals/2026/10/netanyahu-set-remain-caretaker-after-inconclusive-israeli-election"
+     "Al Jazeera, 1 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+    ],
+    [
+     "Al Jazeera, 5 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
     ]
    ]
   },
