@@ -1,7 +1,28 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-07",
  "note": "",
  "items": [
+  {
+   "id": "us-301-14",
+   "title": "US proposes new tariffs on 14 economies",
+   "type": "tariffs",
+   "region": "Global",
+   "where": "United States",
+   "lon": -77.04,
+   "lat": 38.9,
+   "date": "2026-12-01",
+   "summary": "On 1 December the US Trade Representative proposed additional Section 301 tariffs on 14 economies after investigations into excess production capacity. Proposed rates include up to 15% for the EU, Japan, South Korea, Switzerland and Taiwan, up to 25% for India and up to 35% for Vietnam, with lower rates offered to some if they reach trade deals.",
+   "src": [
+    [
+     "Deloitte Trade corner, 4 Dec 2026",
+     "https://www.taxathand.com/article/42058/United-States/2026/Trade-corner-4-December-2026"
+    ],
+    [
+     "Vinetur, 2 Dec 2026",
+     "https://www.vinetur.com/en/20261202112412/us-proposes-tariffs-on-imports-from-14-trading-partners.html"
+    ]
+   ]
+  },
   {
    "id": "us-cn-tariffs",
    "title": "US and China extend their tariff truce",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "",
  "items": [
   {
@@ -38,20 +38,20 @@
    "parties": "Sudanese Armed Forces (SAF) vs Rapid Support Forces (RSF)",
    "src": [
     [
+     "Sudan Tribune, 6 Dec 2026",
+     "https://sudantribune.com/article/322043"
+    ],
+    [
      "Sudan Tribune, 1 Dec 2026",
      "https://sudantribune.com/article/321850"
     ],
     [
      "Sudan Tribune, 2 Dec 2026",
      "https://sudantribune.com/article/321900"
-    ],
-    [
-     "CFR Conflict Tracker, Dec 2026",
-     "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
     ]
    ],
    "title": "Sudan civil war",
-   "summary": "Fighting has shifted to Kordofan and the south-east. On 1 December the army said it repelled an RSF and SPLM-N attack in Blue Nile state, and on 2 December it said RSF forces were massing across the Ethiopian border near Gedaref, a claim not independently verified. An unattributed drone strike hit a UN facility in Nyala, South Darfur, on 2 December.",
+   "summary": "Fighting has shifted to Kordofan and the south-east. On 1 December the army said it repelled an RSF and SPLM-N attack in Blue Nile state, and on 2 December it said RSF forces were massing across the Ethiopian border near Gedaref, a claim not independently verified. An unattributed drone strike hit a UN facility in Nyala, South Darfur, on 2 December. On 6 December the army said a dawn drone strike destroyed a cargo plane at RSF-held Nyala airport in South Darfur.",
    "where": "Africa"
   },
   {
@@ -86,6 +86,10 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
+     "Foreign Exchanges, 6 Dec 2026",
+     "https://foreignexchanges.news/p/world-roundup-december-5-6-2026"
+    ],
+    [
      "Just Security (AP), 4 Dec 2026",
      "https://www.justsecurity.org/166927/early-edition-december-4-2026/"
     ],
@@ -95,7 +99,7 @@
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed in September, and Houthi forces have advanced to within about 60 km of Aden. On 3 December four Syrian officers, including Syria’s navy commander, died at a military base in Saudi Arabia: officials told AP a Houthi strike killed them, while Damascus and Riyadh called it a training accident. The Saudi-led coalition has struck Hodeidah port and the Ras Isa fuel terminal.",
+   "summary": "Full-scale fighting resumed in September, and Houthi forces have advanced to within about 60 km of Aden. On 3 December four Syrian officers, including Syria’s navy commander, died at a military base in Saudi Arabia: officials told AP a Houthi strike killed them, while Damascus and Riyadh called it a training accident. The Saudi-led coalition has struck Hodeidah port and the Ras Isa fuel terminal. On 6 December a Houthi drone hit the Faisaliah Tower in Riyadh, causing minor damage and no reported casualties.",
    "where": "Middle East"
   },
   {
@@ -116,12 +120,12 @@
      "https://www.timesofisrael.com/liveblog-december-05-2026/"
     ],
     [
-     "Straits Daily Brief, 5 Dec 2026",
-     "https://straits.live/briefs/2026-12-05"
+     "AP via Yahoo News, 6 Dec 2026",
+     "https://ca.news.yahoo.com/latest-news-bulletin-december-6th-170026607.html"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. On 5 December Iran’s Revolutionary Guards said five tankers using ‘unauthorised routes’ exploded and caught fire east of the strait; the UK maritime agency UKMTO reported three vessels struck near Fujairah. A US F-16 went down near the strait the same week; the pilot was rescued.",
+   "summary": "US and Israeli strikes began on 28 February 2026, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. On 5 December Iran’s Revolutionary Guards said five tankers using ‘unauthorised routes’ exploded and caught fire east of the strait; the UK maritime agency UKMTO reported three vessels struck near Fujairah. The US military said on 6 December that an F-16 that crashed near the strait on 4 December had been downed by another US aircraft; the pilot was rescued.",
    "where": "Middle East"
   },
   {
@@ -134,8 +138,12 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "Times of Israel live, 28 Nov 2026",
-     "https://www.timesofisrael.com/liveblog-november-28-2026/"
+     "WAFA, 6 Dec 2026",
+     "https://english.wafa.ps/Pages/Details/177592"
+    ],
+    [
+     "Times of Israel live, 6 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-06-2026/"
     ],
     [
      "Al Jazeera, 18 Nov 2026",
@@ -143,7 +151,7 @@
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. Israeli forces began their first ground push into central Gaza since the truce on 18 November, and on 28 November an Israeli strike in Gaza City killed two people working for Médecins Sans Frontières; MSF said they were watchmen, while Israel said they were militants.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. On 6 December an Israeli strike on an apartment building in Gaza City killed at least six people, including at least one child, according to local medical sources; Israeli officials said the target was Nafez Sabih, head of Hamas’s armed wing. Israeli forces began a ground push into central Gaza on 18 November.",
    "where": "Middle East"
   },
   {
@@ -350,16 +358,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
-     "Middle East Monitor, 19 Nov 2026",
-     "https://www.middleeastmonitor.com/?p=879512"
+     "Al Jazeera, 6 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
     ],
     [
-     "Shafaq News (IDF statement), 19 Nov 2026",
-     "https://shafaq.com/en/Middle-East/Israeli-airstrikes-hit-eastern-Lebanon"
+     "Middle East Monitor (Anadolu), 6 Dec 2026",
+     "https://www.middleeastmonitor.com/20261206-lebanon-says-over-111-soldiers-police-officers-injured-in-protests-by-hezbollah-supporters/"
+    ],
+    [
+     "Middle East Monitor, 19 Nov 2026",
+     "https://www.middleeastmonitor.com/?p=879512"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, including on 19 November, saying it is stopping Hezbollah from rearming. Days earlier it said it had hit a weapons shipment near the Syrian border.",
+   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, including on 19 November, saying it is stopping Hezbollah from rearming. Days earlier it said it had hit a weapons shipment near the Syrian border. Since 1 December, Hezbollah supporters have blocked roads across Beirut, including the airport road, in protest at a cabinet decision to refer a case over seized explosives linked to the group to Lebanon’s top security court; the prime minister said more than 111 soldiers and police were injured in four days.",
    "where": "Middle East"
   },
   {

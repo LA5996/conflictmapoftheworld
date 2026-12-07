@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "",
  "items": [
+  {
+   "id": "isr-government",
+   "title": "Eisenkot announces new Israeli government",
+   "type": "leadership",
+   "region": "Middle East",
+   "where": "Israel",
+   "lon": 35.21,
+   "lat": 31.77,
+   "date": "2026-12-06",
+   "summary": "Shortly before the 6 December deadline, opposition leader Gadi Eisenkot said he had formed a new ‘emergency government’ and informed President Isaac Herzog, clearing the way to end Benjamin Netanyahu’s tenure as prime minister. Eisenkot had sealed coalition deals with Naftali Bennett and Yair Lapid on 1 December; Likud called the coalition illegitimate and urged a unity government.",
+   "src": [
+    [
+     "Al Jazeera, 6 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    ],
+    [
+     "Times of Israel live, 6 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-06-2026/"
+    ]
+   ]
+  },
   {
    "id": "twn-local",
    "title": "Taiwan local elections: DPP gains, KMT keeps Taipei",
@@ -164,15 +185,19 @@
   },
   {
    "id": "ssd-vote",
-   "title": "South Sudan elections scheduled",
-   "type": "upcoming",
+   "title": "South Sudan postpones elections to February 2027",
+   "type": "legal",
    "region": "Africa",
    "where": "South Sudan",
    "lon": 31.58,
    "lat": 4.85,
-   "date": "2026-12-22",
-   "summary": "South Sudan is due to hold its first elections since independence on 22 December, amid renewed fighting and warnings from the UN about rising violence.",
+   "date": "2026-11-14",
+   "summary": "South Sudan’s National Elections Commission postponed the presidential and parliamentary elections, which had been set for 22 December 2026, to 11 February 2027. It would be the country’s first election since independence in 2011.",
    "src": [
+    [
+     "Wikipedia: 2026 in South Sudan",
+     "https://en.wikipedia.org/wiki/2026_in_South_Sudan"
+    ],
     [
      "Yeni Şafak (AFP), 8 Nov 2026",
      "https://en.yenisafak.com/world/south-sudan-clashes-kill-23-ahead-of-december-elections-3725314"
