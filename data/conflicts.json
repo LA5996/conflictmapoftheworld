@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
-     "Reuters via US News, 5 Dec 2026",
-     "https://www.usnews.com/news/world/articles/2026-12-05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says"
+     "Kyiv Independent, 7 Dec 2026",
+     "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
+    ],
+    [
+     "Just Security, 7 Dec 2026",
+     "https://justsecurity.org/167115/early-edition-december-7-2026"
     ],
     [
      "Al Jazeera, 5 Dec 2026",
      "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
-    ],
-    [
-     "NPR, 4 Dec 2026",
-     "https://www.npr.org/2026/12/04/nx-s1-6065512/the-news-roundup-for-december-4-2026"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russian missile and drone attacks overnight and on 5 December killed at least 12 people across Ukraine, Reuters reported, with Kyiv and a critical Dnipro river dam at Kaniv among the targets. President Zelensky warned of a shortage of Patriot interceptors against ballistic missiles. Ukraine continues long-range drone strikes inside Russia, and US-brokered talks in November ended without a breakthrough.",
+   "summary": "Russian strikes continue daily: Ukrainian officials said overnight attacks killed at least 12 people on 5 December, and a glide bomb on Izium on 7 December killed two people and injured 11, among them five children. Zelensky has warned of a shortage of Patriot interceptors. Ukraine keeps up long-range strikes inside Russia, and intelligence chief Kyrylo Budanov said a prisoner exchange involving more than 1,000 people could happen this week.",
    "where": "Europe"
   },
   {
@@ -38,20 +38,20 @@
    "parties": "Sudanese Armed Forces (SAF) vs Rapid Support Forces (RSF)",
    "src": [
     [
+     "AP via Ahram Online, 30 Nov 2026",
+     "https://english.ahram.org.eg/News/583702.aspx"
+    ],
+    [
      "Sudan Tribune, 6 Dec 2026",
      "https://sudantribune.com/article/322043"
     ],
     [
      "Sudan Tribune, 1 Dec 2026",
      "https://sudantribune.com/article/321850"
-    ],
-    [
-     "Sudan Tribune, 2 Dec 2026",
-     "https://sudantribune.com/article/321900"
     ]
    ],
    "title": "Sudan civil war",
-   "summary": "Fighting has shifted to Kordofan and the south-east. On 1 December the army said it repelled an RSF and SPLM-N attack in Blue Nile state, and on 2 December it said RSF forces were massing across the Ethiopian border near Gedaref, a claim not independently verified. An unattributed drone strike hit a UN facility in Nyala, South Darfur, on 2 December. On 6 December the army said a dawn drone strike destroyed a cargo plane at RSF-held Nyala airport in South Darfur.",
+   "summary": "The army has the momentum in Kordofan: ACLED says it retook more than 30 villages and towns in November, and AP reports a wave of senior RSF commanders defecting to the military. Fighting continues in Blue Nile state and South Darfur, where the army said a drone strike destroyed a cargo plane at RSF-held Nyala airport on 6 December. An unattributed drone strike hit a UN facility in Nyala on 2 December.",
    "where": "Africa"
   },
   {
@@ -138,12 +138,12 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "WAFA, 6 Dec 2026",
-     "https://english.wafa.ps/Pages/Details/177592"
+     "Al Jazeera, 7 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
     ],
     [
-     "Times of Israel live, 6 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-06-2026/"
+     "Just Security, 7 Dec 2026",
+     "https://justsecurity.org/167115/early-edition-december-7-2026"
     ],
     [
      "Al Jazeera, 18 Nov 2026",
@@ -151,7 +151,7 @@
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. On 6 December an Israeli strike on an apartment building in Gaza City killed at least six people, including at least one child, according to local medical sources; Israeli officials said the target was Nafez Sabih, head of Hamas’s armed wing. Israeli forces began a ground push into central Gaza on 18 November.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. On 6 December an Israeli strike on a Gaza City apartment building killed at least six people; Israel said it killed Nafez Sabih, head of Hamas’s armed wing. Another strike on Gaza City’s Sheikh Radwan area on 7 December killed at least two people, Gaza Civil Defence said. Israeli forces began a ground push into central Gaza on 18 November.",
    "where": "Middle East"
   },
   {
@@ -164,16 +164,20 @@
    "parties": "Congolese army and allied Wazalendo militias vs Rwanda-backed M23 and allies",
    "src": [
     [
-     "Al Jazeera, 18 Nov 2026",
-     "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east"
+     "UN News, 7 Dec 2026",
+     "https://news.un.org/en/story/2026/12/1168945"
     ],
     [
-     "Africanews (AP), 3 Nov 2026",
-     "https://www.africanews.com/amp/2026/11/03/un-peacekeeping-head-meets-leaders-of-rebel-coalition-in-eastern-drc/"
+     "AP via WSLS, 4 Dec 2026",
+     "https://www.wsls.com/news/world/2026/12/04/congos-rebel-violence-rages-on-a-year-after-trump-said-he-ended-it/"
+    ],
+    [
+     "Security Council Report, Dec 2026",
+     "https://www.securitycouncilreport.org/monthly-forecast/2026-12/democratic-republic-of-the-congo-36.php"
     ]
    ],
    "title": "Eastern DR Congo (M23)",
-   "summary": "Peace tracks in Washington and Doha continue, but fighting persists in North and South Kivu. In October M23 and allied groups formed a new coalition, the Front for the Refoundation of the Nation, led by former president Joseph Kabila.",
+   "summary": "Fighting between the Congolese army and M23 continues in North and South Kivu despite peace deals signed in Washington and Doha. M23 is now part of the Front for the Refoundation of the Nation, a coalition led by former president Joseph Kabila. On 7 December UN-mandated investigators said renewed clashes had forced thousands to flee and urged all sides to protect civilians.",
    "where": "Africa"
   },
   {
@@ -296,16 +300,16 @@
    "parties": "Government forces vs opposition SPLA-IO and allied militias; local armed groups",
    "src": [
     [
-     "Yeni Şafak (AFP), 8 Nov 2026",
-     "https://en.yenisafak.com/world/south-sudan-clashes-kill-23-ahead-of-december-elections-3725314"
+     "Al Jazeera, 14 Nov 2026",
+     "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february"
     ],
     [
-     "Global Centre for R2P, 16 Nov 2026",
-     "https://globalr2p.org/countries/south-sudan"
+     "Yeni Şafak (AFP), 8 Nov 2026",
+     "https://en.yenisafak.com/world/south-sudan-clashes-kill-23-ahead-of-december-elections-3725314"
     ]
    ],
    "title": "South Sudan",
-   "summary": "Government–opposition fighting has escalated since late 2025, alongside deadly local clashes such as one in Ruweng that killed 23 on 8 November. Elections are scheduled for 22 December.",
+   "summary": "Government–opposition fighting has escalated since late 2025, alongside deadly local clashes such as one in Ruweng that killed 23 on 8 November. National elections, the first since independence, were postponed in November from 22 December to 11 February 2027.",
    "where": "Africa"
   },
   {
@@ -358,20 +362,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
-     "Al Jazeera, 6 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
+     "Al Jazeera, 7 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist"
+    ],
+    [
+     "Middle East Eye live, 7 Dec 2026",
+     "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-supporters-begin-withdrawing-beirut-airport-road"
     ],
     [
      "Middle East Monitor (Anadolu), 6 Dec 2026",
      "https://www.middleeastmonitor.com/20261206-lebanon-says-over-111-soldiers-police-officers-injured-in-protests-by-hezbollah-supporters/"
-    ],
-    [
-     "Middle East Monitor, 19 Nov 2026",
-     "https://www.middleeastmonitor.com/?p=879512"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, including on 19 November, saying it is stopping Hezbollah from rearming. Days earlier it said it had hit a weapons shipment near the Syrian border. Since 1 December, Hezbollah supporters have blocked roads across Beirut, including the airport road, in protest at a cabinet decision to refer a case over seized explosives linked to the group to Lebanon’s top security court; the prime minister said more than 111 soldiers and police were injured in four days.",
+   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December, Hezbollah supporters have blocked roads across Lebanon in protest at the referral of a case over seized explosives linked to the group to the Judicial Council; the government says more than 100 soldiers and police have been injured. On 7 December, the seventh day, supporters began leaving the Beirut airport road after Hezbollah called for it to reopen, but roadblocks continued elsewhere.",
    "where": "Middle East"
   },
   {
@@ -384,6 +388,10 @@
    "parties": "Syrian government, local armed groups; Israeli forces in the south",
    "src": [
     [
+     "Just Security, 7 Dec 2026",
+     "https://justsecurity.org/167115/early-edition-december-7-2026"
+    ],
+    [
      "Shafaq News, Nov 2026",
      "https://shafaq.com/en/Syria/Israeli-flares-gunfire-and-drones-over-Daraa-and-Quneitra"
     ],
@@ -393,7 +401,7 @@
     ]
    ],
    "title": "Syria (post-Assad instability)",
-   "summary": "Violence is far below civil-war levels, but Israeli incursions, raids and shelling in Quneitra and Daraa provinces rose to a 2026 high in October, according to a Syrian monitoring centre.",
+   "summary": "Violence is far below civil-war levels, but Israeli incursions, raids and shelling in Quneitra and Daraa provinces rose to a 2026 high in October, according to a Syrian monitoring centre. The Israeli military said it killed six armed people approaching its zone in southern Syria on 4 December.",
    "where": "Middle East"
   },
   {

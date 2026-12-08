@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "note": "",
  "items": [
   {
@@ -11,8 +11,12 @@
    "lon": 63.0,
    "lat": 29.0,
    "date": "2026-12-05",
-   "summary": "Gunmen used an explosives-laden vehicle to storm a camp at a Barrick-operated copper and gold project on 5 December. Officials said eight people were killed, including an Australian and two South Africans; the separatist Balochistan Liberation Front claimed the attack, though accounts of the group responsible differed.",
+   "summary": "Gunmen used an explosives-laden vehicle to storm a camp at Barrick’s Reko Diq copper and gold project in Chagai district on 5 December. Barrick confirmed eight dead, four employees and four contractors, among them an Australian and two South Africans, and suspended operations. The separatist Balochistan Liberation Front claimed the attack, though accounts of the group responsible differed.",
    "src": [
+    [
+     "Yahoo Finance, 7 Dec 2026",
+     "https://finance.yahoo.com/news/eight-killed-attack-barrick-reko-091239360.html"
+    ],
     [
      "CNN via KRDO, 5 Dec 2026",
      "https://krdo.com/news/national-world/cnn-world/2026/12/05/hostages-including-foreign-nationals-taken-in-pakistan-says-provincial-official/"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "",
  "items": [
   {
@@ -11,15 +11,19 @@
    "lon": 35.21,
    "lat": 31.77,
    "date": "2026-12-06",
-   "summary": "Shortly before the 6 December deadline, opposition leader Gadi Eisenkot said he had formed a new ‘emergency government’ and informed President Isaac Herzog, clearing the way to end Benjamin Netanyahu’s tenure as prime minister. Eisenkot had sealed coalition deals with Naftali Bennett and Yair Lapid on 1 December; Likud called the coalition illegitimate and urged a unity government.",
+   "summary": "Hours before his 6 December deadline, Gadi Eisenkot said he had formed a minority ‘emergency government’, with outside support expected from Arab-led parties. He formally notified Knesset Speaker Matan Kahana on 7 December, so a confidence vote must be held by 14 December; Reuters reported he is likely to win only by a razor-thin margin. Netanyahu remains caretaker prime minister until then.",
    "src": [
     [
-     "Al Jazeera, 6 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+     "Reuters via US News, 7 Dec 2026",
+     "https://www.usnews.com/news/world/articles/2026-12-07/israels-eisenkot-seeks-to-expand-support-after-announcing-new-government"
     ],
     [
-     "Times of Israel live, 6 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-06-2026/"
+     "Times of Israel live, 7 Dec 2026",
+     "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
+    ],
+    [
+     "Washington Times, 7 Dec 2026",
+     "https://www.washingtontimes.com/news/2026/dec/7/forming-government-sunday-eisenkot-must-win-crucial-confidence-vote/"
     ]
    ]
   },
@@ -195,12 +199,12 @@
    "summary": "South Sudan’s National Elections Commission postponed the presidential and parliamentary elections, which had been set for 22 December 2026, to 11 February 2027. It would be the country’s first election since independence in 2011.",
    "src": [
     [
-     "Wikipedia: 2026 in South Sudan",
-     "https://en.wikipedia.org/wiki/2026_in_South_Sudan"
+     "Al Jazeera, 14 Nov 2026",
+     "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february"
     ],
     [
-     "Yeni Şafak (AFP), 8 Nov 2026",
-     "https://en.yenisafak.com/world/south-sudan-clashes-kill-23-ahead-of-december-elections-3725314"
+     "TRT World, 14 Nov 2026",
+     "https://trtworld.com/article/d1fce509f907"
     ]
    ]
   }

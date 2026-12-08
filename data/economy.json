@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "",
  "items": [
   {
@@ -11,15 +11,19 @@
    "lon": -77.04,
    "lat": 38.9,
    "date": "2026-12-01",
-   "summary": "On 1 December the US Trade Representative proposed additional Section 301 tariffs on 14 economies after investigations into excess production capacity. Proposed rates include up to 15% for the EU, Japan, South Korea, Switzerland and Taiwan, up to 25% for India and up to 35% for Vietnam, with lower rates offered to some if they reach trade deals.",
+   "summary": "On 1 December the US Trade Representative proposed Section 301 tariffs on 14 economies, including China and the EU, after investigations into excess production capacity. Each gets a lower ‘deal rate’ and a higher rate without an agreement: for example 20% or 40% for China, 20% or 35% for Vietnam, 17% or 25% for India, and up to 15% for the EU, Japan, South Korea, Switzerland and Taiwan. China and the EU rejected the overcapacity findings and warned of possible retaliation.",
    "src": [
+    [
+     "Seatrade Maritime, 7 Dec 2026",
+     "https://www.seatrade-maritime.com/regulations/us-tariffs-outlast-presidents"
+    ],
+    [
+     "Legal 500, 7 Dec 2026",
+     "https://www.legal500.com/intelligence/global/international-law/tariff-ied-tariff-stacking-managing-multiple-duties-and-mitigating-import-costs"
+    ],
     [
      "Deloitte Trade corner, 4 Dec 2026",
      "https://www.taxathand.com/article/42058/United-States/2026/Trade-corner-4-December-2026"
-    ],
-    [
-     "Vinetur, 2 Dec 2026",
-     "https://www.vinetur.com/en/20261202112412/us-proposes-tariffs-on-imports-from-14-trading-partners.html"
     ]
    ]
   },
