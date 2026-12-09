@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "",
  "items": [
+  {
+   "id": "nga-plateau",
+   "title": "Gunmen kill dozens in Nigeria’s Plateau State",
+   "type": "communal",
+   "region": "Africa",
+   "where": "Plateau State, Nigeria",
+   "lon": 9.0,
+   "lat": 9.5,
+   "date": "2026-12-05",
+   "summary": "Gunmen attacked several villages in Plateau State over three days ending 5 December. Amnesty International Nigeria counted at least 72 dead and a local group reported 80; the presidency said five security personnel were among the victims. Survivors told AP that soldiers did not respond adequately, and the military has since deployed to the area.",
+   "src": [
+    [
+     "AP via Houston Chronicle, 8 Dec 2026",
+     "https://www.chron.com/news/world/article/survivors-of-nigeria-s-plateau-attacks-say-22570818.php"
+    ],
+    [
+     "Al Jazeera, 8 Dec 2026",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria"
+    ]
+   ]
+  },
   {
    "id": "pak-mine-attack",
    "title": "Militants attack Canadian-run mine in Balochistan",

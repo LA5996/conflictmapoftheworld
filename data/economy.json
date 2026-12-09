@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "",
  "items": [
+  {
+   "id": "us-iran-sanctions-dec",
+   "title": "New US sanctions on Iran oil shipping network",
+   "type": "sanctions",
+   "region": "Middle East",
+   "where": "United States",
+   "lon": -77.04,
+   "lat": 38.9,
+   "to": [
+    53.7,
+    32.4
+   ],
+   "toName": "Iran",
+   "date": "2026-12-08",
+   "summary": "On 8 December US Treasury Secretary Scott Bessent announced sanctions on shipping companies, individuals and tankers that Washington says help Iran move hundreds of millions of dollars’ worth of oil. The US said it would keep up economic pressure until Iran is isolated; separately, Treasury removed several older Iran-related listings, including nine tankers, after a review.",
+   "src": [
+    [
+     "Al Jazeera, 9 Dec 2026",
+     "https://aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
+    ],
+    [
+     "CFR Global Conflict Tracker, 8 Dec 2026",
+     "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran"
+    ]
+   ]
+  },
   {
    "id": "us-301-14",
    "title": "US proposes new tariffs on 14 economies",
