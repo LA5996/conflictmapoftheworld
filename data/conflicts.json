@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "Euronews, 9 Dec 2026",
+     "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes"
+    ],
+    [
+     "Kyiv Independent via Yahoo, 9 Dec 2026",
+     "https://www.yahoo.com/news/world/articles/russian-attacks-kill-4-injure-100105883.html"
+    ],
+    [
      "Reuters via Al Arabiya, 8 Dec 2026",
      "https://english.alarabiya.net/News/world/2026/12/08/four-more-killed-in-ukraine-as-russia-steps-up-energy-strikes"
-    ],
-    [
-     "Euronews, 8 Dec 2026",
-     "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine"
-    ],
-    [
-     "Kyiv Independent, 7 Dec 2026",
-     "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russia is again concentrating strikes on Ukraine’s power grid as winter sets in. On 8 December attacks killed at least four people and caused a blackout in Chernihiv, Reuters reported, and a strike on the outskirts of Vinnytsia killed three people that day, according to regional officials. Ukraine keeps up long-range strikes inside Russia, and intelligence chief Kyrylo Budanov said a prisoner exchange involving more than 1,000 people could happen this week.",
+   "summary": "Russia is again concentrating strikes on Ukraine’s energy system as winter sets in. Overnight strikes on 9 December, mainly on the Kyiv region and Zaporizhzhia, killed at least four people and wounded 41, and Chernivtsi region on the Romanian and Moldovan borders was also hit; Russia’s defence ministry called the attack ‘massive’ and said it hit military-related targets. Ukraine keeps up long-range strikes inside Russia.",
    "where": "Europe"
   },
   {
@@ -38,20 +38,20 @@
    "parties": "Sudanese Armed Forces (SAF) vs Rapid Support Forces (RSF)",
    "src": [
     [
+     "Sudan Tribune, 9 Dec 2026",
+     "https://sudantribune.com/article/322188"
+    ],
+    [
      "Sudan Tribune, 8 Dec 2026",
-     "https://sudantribune.com/article/322117"
+     "https://sudantribune.com/article/322134"
     ],
     [
      "Al Jazeera via Yahoo, 8 Dec 2026",
      "https://www.yahoo.com/news/world/articles/rsf-raids-south-kordofan-kill-141131502.html"
-    ],
-    [
-     "AP via Ahram Online, 30 Nov 2026",
-     "https://english.ahram.org.eg/News/583702.aspx"
     ]
    ],
    "title": "Sudan civil war",
-   "summary": "The army has the momentum in Kordofan, helped by a wave of senior RSF defections, and on 7 December army chief Abdel Fattah al-Burhan ruled out reconciliation, saying the war ends only if the RSF surrenders or is defeated and that troops will push into Darfur. Civilians remain exposed: sources told Al Jazeera on 8 December that RSF raids on villages in South Kordofan killed at least 14 people and displaced thousands.",
+   "summary": "The army has the momentum in Kordofan and Blue Nile, and army chief Abdel Fattah al-Burhan said on 7 December the war ends only if the RSF surrenders or is defeated. RSF raids on South Kordofan villages killed at least 14 civilians on 8 December, and Sudan told the UN on 9 December of RSF forces massing across the Ethiopian border. A Human Rights Watch report on 8 December said UAE authorities trained and directed Colombian contractors and RSF fighters.",
    "where": "Africa"
   },
   {
@@ -86,12 +86,12 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
-     "ABC News live, 8 Dec 2026",
-     "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+     "AP via CP24, 9 Dec 2026",
+     "https://www.cp24.com/news/world/2026/12/09/iran-backed-houthis-hit-a-saudi-skyscraper-and-other-mideast-news/"
     ],
     [
-     "Middle East Eye live, 8 Dec 2026",
-     "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-issue-evacuation-warning-saudi-arabias-kingdom-tower"
+     "Reuters via BOE Report, 9 Dec 2026",
+     "https://boereport.com/2026/12/09/from-the-gulf-bureau-nine-months-of-war/"
     ],
     [
      "Reuters via Al-Monitor, 24 Nov 2026",
@@ -99,7 +99,7 @@
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year, and Houthi forces have advanced to within about 60 km of Aden. The war is spilling into Saudi Arabia: on 8 December a Houthi missile hit a tower in Riyadh, injuring at least 13 people according to Saudi civil defence, and the Houthis issued an evacuation warning for Riyadh’s Kingdom Tower. Saudi-led coalition air strikes on Houthi-held areas, including Sanaa, have intensified.",
+   "summary": "Full-scale fighting resumed this year, and Houthi forces have advanced to within about 60 km of Aden. The war is spilling into Saudi Arabia: early on 9 December a Houthi projectile hit Riyadh’s Kingdom Tower, wounding 13 people according to Saudi civil defence, the second skyscraper hit in the capital in under a week. Saudi-led coalition air strikes on Houthi-held areas have intensified, including on a power station in Sanaa.",
    "where": "Middle East"
   },
   {
@@ -138,12 +138,12 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "Arab News (AFP), 8 Dec 2026",
-     "https://www.arabnews.com/middle-east/israeli-strike-in-gaza-kills-hamas-official-and-teen-girl-palestinians-say-3015589"
+     "Reuters via US News, 9 Dec 2026",
+     "https://www.usnews.com/news/world/articles/2026-12-09/israeli-airstrike-kills-two-in-gaza-as-heavy-rains-soak-tent-encampments"
     ],
     [
-     "Al Jazeera, 7 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
+     "Al Jazeera, 9 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
     ],
     [
      "Just Security, 7 Dec 2026",
@@ -151,7 +151,7 @@
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. On 6 December an Israeli strike on a Gaza City apartment building killed at least six people; Israel said it killed Nafez Sabih, head of Hamas’s armed wing. A strike in Gaza City’s Sheikh Radwan area early on 7 December killed a Hamas military official and a 16-year-old girl, Palestinian sources said; Israel said it targeted a Hamas operative and was reviewing reports of civilian deaths.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. On 6 December Israel said it killed Nafez Sabih, head of Hamas’s armed wing, in a Gaza City strike that killed at least six people. On 9 December medics said an Israeli drone strike on a tent camp in Jabalia killed an 8-year-old girl and a man; Israel said it was unaware of the incident. A week-long storm has flooded displacement camps, and the health ministry says severe weather has killed at least 13 people in the past month.",
    "where": "Middle East"
   },
   {
@@ -362,20 +362,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
+     "The National, 9 Dec 2026",
+     "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/"
+    ],
+    [
+     "Times of Israel live, 9 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-09-2026/"
+    ],
+    [
      "Al Jazeera, 8 Dec 2026",
      "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
-    ],
-    [
-     "AFP via Al-Monitor, 8 Dec 2026",
-     "https://www.al-monitor.com/originals/2026/12/hezbollah-calls-nationwide-protests-govt-presses-explosives-case"
-    ],
-    [
-     "Middle East Monitor (Anadolu), 6 Dec 2026",
-     "https://www.middleeastmonitor.com/20261206-lebanon-says-over-111-soldiers-police-officers-injured-in-protests-by-hezbollah-supporters/"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have blocked roads in protest at the referral of a case over half a tonne of seized Hezbollah explosives to the Judicial Council; the government says more than 100 soldiers and police have been injured. After President Joseph Aoun said there was ‘no going back’ on the referral, Hezbollah called for a nationwide strike and protests on 9 December.",
+   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have protested the referral of an explosives case involving 13 Hezbollah members to the Judicial Council, a top security court whose rulings cannot be appealed. After President Joseph Aoun said there was ‘no going back’, Hezbollah held a nationwide strike on 9 December, and clashes between its supporters and the army were reported in several places.",
    "where": "Middle East"
   },
   {

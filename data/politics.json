@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "",
  "items": [
   {
@@ -11,8 +11,12 @@
    "lon": 35.21,
    "lat": 31.77,
    "date": "2026-12-06",
-   "summary": "Hours before his 6 December deadline, Gadi Eisenkot said he had formed a minority ‘emergency government’, with outside support expected from Arab-led parties. Knesset Speaker Matan Kahana notified lawmakers on 7 December, so a confidence vote must be held by 14 December; Hebrew-language media reported it is planned for the afternoon of 10 December. Reuters expects a razor-thin margin; Netanyahu remains caretaker prime minister until then.",
+   "summary": "Gadi Eisenkot has formed a minority ‘emergency government’ with outside support expected from Arab-led parties, and the Knesset must hold a confidence vote by 14 December; Hebrew-language media reported it is planned for the afternoon of 10 December. On 9 December two lawmakers, Yashar’s Peretz and UTJ’s Stark, were reported to plan to vote against, but Eisenkot was still said to have a majority. Netanyahu remains caretaker prime minister until the vote.",
    "src": [
+    [
+     "Times of Israel live, 9 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-09-2026/"
+    ],
     [
      "Times of Israel live, 8 Dec 2026",
      "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
@@ -20,10 +24,6 @@
     [
      "Reuters via US News, 7 Dec 2026",
      "https://www.usnews.com/news/world/articles/2026-12-07/israels-eisenkot-seeks-to-expand-support-after-announcing-new-government"
-    ],
-    [
-     "Times of Israel live, 7 Dec 2026",
-     "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/"
     ]
    ]
   },
