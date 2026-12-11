@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Curated items. The map also shows live earthquakes of magnitude 5.5+ from the US Geological Survey.",
  "items": [
   {
@@ -11,8 +11,12 @@
    "lon": -79.6,
    "lat": -0.6,
    "date": "2026-12-06",
-   "summary": "Heavy rains linked to El Niño have caused floods and landslides along Ecuador’s coast. A landslide in Santo Domingo de los Tsáchilas killed five children on 6 December, around a dozen people were still missing in San Vicente on 8 December, and four health workers and relatives died that day when their vehicle was swept away in Santa Elena. Since late August the risk management agency has counted at least 46 dead and more than 178,000 people affected.",
+   "summary": "Heavy rains linked to El Niño have caused floods and landslides along Ecuador’s coast, with red alerts in three provinces. Recent deaths include five children in a Santo Domingo landslide on 6 December and four health workers and relatives in Santa Elena on 8 December, and Puerto López in Manabí flooded overnight into 10 December. Officials now count 55 deaths and more than 197,000 people affected since late August.",
    "src": [
+    [
+     "Latin Times, 10 Dec 2026",
+     "https://www.latintimes.com/ecuador-el-nino-rains-flooding-manabi-coast-602570"
+    ],
     [
      "CGTN, 10 Dec 2026",
      "https://news.cgtn.com/news/2026-12-10/Four-more-killed-as-El-Nino-related-rains-batter-Ecuador-1SKPBj9z7xe/p.html"
@@ -20,10 +24,6 @@
     [
      "AFP via Phys.org, 8 Dec 2026",
      "https://phys.org/news/2026-12-dozen-ecuadorians-deadly-el-nio.html"
-    ],
-    [
-     "UPI, 7 Dec 2026",
-     "https://www.upi.com/Top_News/World-News/2026/12/07/latam-ecuador-el-nino-floods/7911796662732"
     ]
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "Kyiv Independent, 10 Dec 2026",
+     "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+    ],
+    [
+     "Kyiv Independent, 10 Dec 2026",
+     "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
+    ],
+    [
      "Euronews, 9 Dec 2026",
      "https://www.euronews.com/2026/12/09/four-killed-as-russia-hammers-two-ukrainian-regions-in-massive-overnight-strikes"
-    ],
-    [
-     "Kyiv Independent via Yahoo, 9 Dec 2026",
-     "https://www.yahoo.com/news/world/articles/russian-attacks-kill-4-injure-100105883.html"
-    ],
-    [
-     "Reuters via Al Arabiya, 8 Dec 2026",
-     "https://english.alarabiya.net/News/world/2026/12/08/four-more-killed-in-ukraine-as-russia-steps-up-energy-strikes"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russia is again concentrating strikes on Ukraine’s energy system as winter sets in. Overnight strikes on 9 December, mainly on the Kyiv region and Zaporizhzhia, killed at least four people and wounded 41, and Chernivtsi region on the Romanian and Moldovan borders was also hit; Russia’s defence ministry called the attack ‘massive’ and said it hit military-related targets. Ukraine keeps up long-range strikes inside Russia.",
+   "summary": "Russia keeps up heavy strikes on Ukrainian cities and the energy grid: attacks killed five people and injured 60 over the day to 10 December, and a ballistic missile attack on Kyiv that evening and overnight reportedly hit key infrastructure and killed four people in the region. A UN report published on 10 December said civilian casualties in Ukrainian-held territory rose 76% from June to November compared with a year earlier. Ukraine keeps up long-range strikes inside Russia.",
    "where": "Europe"
   },
   {
@@ -38,20 +38,20 @@
    "parties": "Sudanese Armed Forces (SAF) vs Rapid Support Forces (RSF)",
    "src": [
     [
+     "Radio Tamazuj, 10 Dec 2026",
+     "https://www.radiotamazuj.org/en/news/article/un-sudan-hostilities-killing-civilians-displacing-thousands"
+    ],
+    [
      "Sudan Tribune, 9 Dec 2026",
      "https://sudantribune.com/article/322188"
     ],
     [
      "Sudan Tribune, 8 Dec 2026",
-     "https://sudantribune.com/article/322134"
-    ],
-    [
-     "Al Jazeera via Yahoo, 8 Dec 2026",
-     "https://www.yahoo.com/news/world/articles/rsf-raids-south-kordofan-kill-141131502.html"
+     "https://sudantribune.com/article/322117"
     ]
    ],
    "title": "Sudan civil war",
-   "summary": "The army has the momentum in Kordofan and Blue Nile, and army chief Abdel Fattah al-Burhan said on 7 December the war ends only if the RSF surrenders or is defeated. RSF raids on South Kordofan villages killed at least 14 civilians on 8 December, and Sudan told the UN on 9 December of RSF forces massing across the Ethiopian border. A Human Rights Watch report on 8 December said UAE authorities trained and directed Colombian contractors and RSF fighters.",
+   "summary": "The army has the momentum in Kordofan and Blue Nile, and army chief Abdel Fattah al-Burhan said on 7 December the war ends only if the RSF surrenders or is defeated. Civilians keep paying the price: the UN said attacks on at least 10 villages in South Kordofan’s Abbasiya locality on 7 December reportedly killed more than 20 people, and IOM estimates nearly 440,000 people have fled the Kordofan region since late October. Sudan also told the UN on 9 December of RSF forces massing across the Ethiopian border.",
    "where": "Africa"
   },
   {
@@ -86,20 +86,20 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
+     "Gulf News live, 10 Dec 2026",
+     "https://gulfnews.com/world/americas/middle-east-war-uae-condemns-houthi-attack-on-riyadh-as-us-vows-sustained-pressure-on-iran-1.500777908"
+    ],
+    [
      "AP via CP24, 9 Dec 2026",
      "https://www.cp24.com/news/world/2026/12/09/iran-backed-houthis-hit-a-saudi-skyscraper-and-other-mideast-news/"
     ],
     [
-     "Reuters via BOE Report, 9 Dec 2026",
-     "https://boereport.com/2026/12/09/from-the-gulf-bureau-nine-months-of-war/"
-    ],
-    [
-     "Reuters via Al-Monitor, 24 Nov 2026",
-     "https://www.al-monitor.com/originals/2026/11/houthis-wont-seize-aden-yemeni-government-forces-say"
+     "Khaleej Times live, 10 Dec 2026",
+     "https://www.khaleejtimes.com/world/mena/worldmenaus-israel-iran-saudi-arabia-yemen-war-live-updates-december-10-2026"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year, and Houthi forces have advanced to within about 60 km of Aden. The war is spilling into Saudi Arabia: early on 9 December a Houthi projectile hit Riyadh’s Kingdom Tower, wounding 13 people according to Saudi civil defence, the second skyscraper hit in the capital in under a week. Saudi-led coalition air strikes on Houthi-held areas have intensified, including on a power station in Sanaa.",
+   "summary": "Full-scale fighting resumed this year, and Houthi forces have advanced to within about 60 km of Aden. The war is spilling into Saudi Arabia: a Houthi projectile hit Riyadh’s Kingdom Tower on 9 December, wounding 13 people according to Saudi civil defence. On 10 December the Saudi-led coalition released video of what it said were strikes destroying a Houthi training camp, and Houthi media reported strikes on several areas including Sanaa and Hodeidah.",
    "where": "Middle East"
   },
   {
@@ -138,20 +138,20 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
+     "Times of Israel live, 10 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-10-2026/"
+    ],
+    [
      "Reuters via US News, 9 Dec 2026",
      "https://www.usnews.com/news/world/articles/2026-12-09/israeli-airstrike-kills-two-in-gaza-as-heavy-rains-soak-tent-encampments"
     ],
     [
      "Al Jazeera, 9 Dec 2026",
      "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
-    ],
-    [
-     "Just Security, 7 Dec 2026",
-     "https://justsecurity.org/167115/early-edition-december-7-2026"
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. On 6 December Israel said it killed Nafez Sabih, head of Hamas’s armed wing, in a Gaza City strike that killed at least six people. On 9 December medics said an Israeli drone strike on a tent camp in Jabalia killed an 8-year-old girl and a man; Israel said it was unaware of the incident. A week-long storm has flooded displacement camps, and the health ministry says severe weather has killed at least 13 people in the past month.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. On 9 December medics said an Israeli drone strike on a tent camp in Jabalia killed an 8-year-old girl and a man; Israel said it was unaware of the incident. A week-long winter storm has flooded displacement camps: on 10 December three people, including a 14-year-old, died when a wall and part of a building collapsed in Gaza City, medics said.",
    "where": "Middle East"
   },
   {
@@ -168,16 +168,16 @@
      "https://news.un.org/en/story/2026/12/1168945"
     ],
     [
-     "AP via WSLS, 4 Dec 2026",
-     "https://www.wsls.com/news/world/2026/12/04/congos-rebel-violence-rages-on-a-year-after-trump-said-he-ended-it/"
+     "Rio Times, 10 Dec 2026",
+     "https://www.riotimesonline.com/congo-adf-rebels-kill-200-civilians-november-un"
     ],
     [
-     "Security Council Report, Dec 2026",
-     "https://www.securitycouncilreport.org/monthly-forecast/2026-12/democratic-republic-of-the-congo-36.php"
+     "AP via WSLS, 4 Dec 2026",
+     "https://www.wsls.com/news/world/2026/12/04/congos-rebel-violence-rages-on-a-year-after-trump-said-he-ended-it/"
     ]
    ],
    "title": "Eastern DR Congo (M23)",
-   "summary": "Fighting between the Congolese army and M23 continues in North and South Kivu despite peace deals signed in Washington and Doha. M23 is now part of the Front for the Refoundation of the Nation, a coalition led by former president Joseph Kabila. On 7 December UN-mandated investigators said renewed clashes had forced thousands to flee and urged all sides to protect civilians.",
+   "summary": "Fighting between the Congolese army and M23 continues in North and South Kivu despite peace deals signed in Washington and Doha; M23 is now part of a coalition led by former president Joseph Kabila. On 7 December UN-mandated investigators said renewed clashes had forced thousands to flee. Separately, a UN envoy told the Security Council on 9 December that the Islamic State-linked ADF killed more than 200 civilians in eastern Congo in November.",
    "where": "Africa"
   },
   {
@@ -362,20 +362,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
-     "The National, 9 Dec 2026",
-     "https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/"
+     "Al Jazeera, 10 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
     ],
     [
-     "Times of Israel live, 9 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-09-2026/"
+     "Reuters via TimesLIVE, 10 Dec 2026",
+     "https://www.timeslive.co.za/news/world/2026-12-10-hezbollah-protests-force-lebanon-cabinet-to-postpone-meeting/"
     ],
     [
-     "Al Jazeera, 8 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
+     "The National, 10 Dec 2026",
+     "https://www.thenationalnews.com/news/mena/2026/12/10/hezbollah-protesters-assemble-in-beirut-before-cabinet-meeting/"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have protested the referral of an explosives case involving 13 Hezbollah members to the Judicial Council, a top security court whose rulings cannot be appealed. After President Joseph Aoun said there was ‘no going back’, Hezbollah held a nationwide strike on 9 December, and clashes between its supporters and the army were reported in several places.",
+   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have blocked roads in protest at the referral of an explosives case involving 13 Hezbollah members to the Judicial Council; the army says it has arrested 77 people. On 10 December protesters blocked roads to the seat of government and the cabinet postponed its weekly meeting, while Prime Minister Nawaf Salam said the government would not retreat under pressure.",
    "where": "Middle East"
   },
   {

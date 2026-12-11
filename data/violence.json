@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "note": "",
  "items": [
   {
@@ -125,23 +125,6 @@
     [
      "Sahara Reporters, 17 Nov 2026",
      "https://saharareporters.com/2026/11/17/breaking-boko-haram-resumes-attacks-southern-borno-targets-nigerian-military-bases"
-    ]
-   ]
-  },
-  {
-   "id": "pak-police",
-   "title": "Pakistani Taliban attack kills 10 police",
-   "type": "insurgent",
-   "region": "Asia",
-   "where": "Khyber Pakhtunkhwa, Pakistan",
-   "lon": 71.5,
-   "lat": 33.0,
-   "date": "2026-11-11",
-   "summary": "The Pakistani Taliban (TTP) claimed an attack that killed 10 policemen, amid repeated clashes between Pakistani and Afghan Taliban forces on the border.",
-   "src": [
-    [
-     "Long War Journal, 12 Nov 2026",
-     "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
     ]
    ]
   },

@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "",
  "items": [
   {
    "id": "isr-government",
-   "title": "Eisenkot announces new Israeli government",
+   "title": "Eisenkot sworn in as Israel’s prime minister",
    "type": "leadership",
    "region": "Middle East",
    "where": "Israel",
    "lon": 35.21,
    "lat": 31.77,
-   "date": "2026-12-06",
-   "summary": "Gadi Eisenkot has formed a minority ‘emergency government’ with outside support expected from Arab-led parties, and the Knesset must hold a confidence vote by 14 December; Hebrew-language media reported it is planned for the afternoon of 10 December. On 9 December two lawmakers, Yashar’s Peretz and UTJ’s Stark, were reported to plan to vote against, but Eisenkot was still said to have a majority. Netanyahu remains caretaker prime minister until the vote.",
+   "date": "2026-12-10",
+   "summary": "On 10 December the Knesset approved Gadi Eisenkot’s minority government by 58 votes to 50, ending Benjamin Netanyahu’s time as prime minister; Eisenkot and his cabinet were sworn in straight after the vote. The coalition brings together factions from six parties, and the Arab-led Joint List said it would not join the government but would not sit in opposition alongside Netanyahu’s bloc. Eisenkot, a former army chief, takes office with major decisions pending on Gaza and Iran.",
    "src": [
     [
-     "Times of Israel live, 9 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-09-2026/"
+     "Al Jazeera, 10 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
     ],
     [
-     "Times of Israel live, 8 Dec 2026",
-     "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-to-inform-bloc-new-government-will-be-sworn-in-thursday-afternoon/"
+     "JNS, 10 Dec 2026",
+     "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
     ],
     [
-     "Reuters via US News, 7 Dec 2026",
-     "https://www.usnews.com/news/world/articles/2026-12-07/israels-eisenkot-seeks-to-expand-support-after-announcing-new-government"
+     "Haaretz live, 10 Dec 2026",
+     "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000"
     ]
    ]
   },
