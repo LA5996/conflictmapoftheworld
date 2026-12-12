@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "Curated items. The map also shows live earthquakes of magnitude 5.5+ from the US Geological Survey.",
  "items": [
   {
@@ -24,27 +24,6 @@
     [
      "AFP via Phys.org, 8 Dec 2026",
      "https://phys.org/news/2026-12-dozen-ecuadorians-deadly-el-nio.html"
-    ]
-   ]
-  },
-  {
-   "id": "ind-arnab",
-   "title": "Cyclone Arnab hits India’s east coast",
-   "type": "storm",
-   "region": "Asia",
-   "where": "Andhra Pradesh and Odisha, India",
-   "lon": 82.2,
-   "lat": 16.7,
-   "date": "2026-10-28",
-   "summary": "Arnab made landfall near Yanam as a very severe cyclonic storm with winds of 125–135 km/h. More than 180,000 people were evacuated; reported deaths range from three to seven as counts continued.",
-   "src": [
-    [
-     "Al Jazeera, 28 Oct 2026",
-     "https://www.aljazeera.com/news/2026/10/28/cyclone-arnab-makes-landfall-in-indias-andhra-pradesh"
-    ],
-    [
-     "Kursiv, 29 Oct 2026",
-     "https://uz.kursiv.media/en/2026-10-29/cyclone-arnab-india-floods/"
     ]
    ]
   },

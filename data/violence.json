@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "",
  "items": [
+  {
+   "id": "usa-milwaukee-mosque",
+   "title": "Shooting at a mosque in Milwaukee",
+   "type": "attack",
+   "region": "Americas",
+   "where": "Milwaukee, Wisconsin, United States",
+   "lon": -87.91,
+   "lat": 43.04,
+   "date": "2026-12-11",
+   "summary": "On 11 December, during Friday prayers, a 19-year-old gunman shot one person dead and wounded another outside the Islamic Dawah Center in Milwaukee, police said. The gunman, who police said wore a swastika, was shot and later died of his injuries.",
+   "src": [
+    [
+     "AFP via Philstar, 12 Dec 2026",
+     "https://www.philstar.com/world/2026/12/12/2576367/gunman-swastika-kills-one-us-mosque-being-shot"
+    ]
+   ]
+  },
   {
    "id": "nga-plateau",
    "title": "Gunmen kill dozens in Nigeria’s Plateau State",
