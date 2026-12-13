@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Curated items. The map also shows live earthquakes of magnitude 5.5+ from the US Geological Survey.",
  "items": [
   {
@@ -67,18 +67,22 @@
   },
   {
    "id": "pse-floods",
-   "title": "Flooding in Gaza’s displacement camps",
+   "title": "Storms and flooding in Gaza’s displacement camps",
    "type": "flood",
    "region": "Middle East",
    "where": "Gaza Strip",
    "lon": 34.4,
    "lat": 31.45,
-   "date": "2026-11-13",
-   "summary": "Winter rains flooded tent camps where most of Gaza’s population lives; Denmark pledged $8.9 million in aid to help with the flooding and the wider humanitarian situation.",
+   "date": "2026-12-10",
+   "summary": "Winter storms have repeatedly flooded tent camps where most of Gaza’s population lives. In heavy rain from 9 December, Palestinian Civil Defence said four people, two women and two children, were killed and 14 injured in building collapses in Gaza City; the UN gave tents and bedding to displaced families at the six collapse sites. Gaza’s health ministry says severe weather killed at least 13 people over the past month.",
    "src": [
     [
-     "Al Jazeera live, 13 Nov 2026",
-     "https://www.aljazeera.com/amp/news/liveblog/2026/11/13/iran-war-live-riyadh-china-discuss-houthis-as-group-claims-aramco-attacks"
+     "UN News, 10 Dec 2026",
+     "https://news.un.org/en/story/2026/12/1168981"
+    ],
+    [
+     "Reuters via US News, 9 Dec 2026",
+     "https://www.usnews.com/news/world/articles/2026-12-09/israeli-airstrike-kills-two-in-gaza-as-heavy-rains-soak-tent-encampments"
     ]
    ]
   }

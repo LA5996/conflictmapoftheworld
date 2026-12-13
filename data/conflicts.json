@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "Kyiv Independent, 12 Dec 2026",
+     "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
+    ],
+    [
+     "AFP via Malay Mail, 12 Dec 2026",
+     "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+    ],
+    [
      "Al Jazeera, 11 Dec 2026",
      "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
-    ],
-    [
-     "AP via CTV News, 11 Dec 2026",
-     "https://www.ctvnews.ca/world/russia-ukraine-war/article/20-killed-in-russian-strike-on-a-bus-in-southeastern-ukraine/"
-    ],
-    [
-     "Euronews, 11 Dec 2026",
-     "https://www.euronews.com/2026/12/11/russian-strikes-across-ukraine-kill-at-least-four-people"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "11 December was one of the deadliest days in months: Ukrainian officials said Russian strikes on two buses in Zaporizhzhia killed at least 25 people, and Al Jazeera counted at least 32 killed across Ukraine that day. A car bomb in central Kyiv the same day killed four people, including a senior Ukrainian commander, and Russian missiles hit a bridge in the capital and power plants. Zelensky said Russia fired 16 ballistic missiles at Kyiv and Dnipro in under an hour on 10 December.",
+   "summary": "Russian attacks killed 31 people and injured 92 across Ukraine in the day to 12 December, local authorities said, 27 of them in Zaporizhzhia region, where strikes hit two buses on 11 December. The same day a car bomb in central Kyiv killed four people, including senior military officials, according to Ukrainian authorities. Russia launched 151 drones overnight into 12 December, and the Air Force said 134 were shot down or suppressed.",
    "where": "Europe"
   },
   {
@@ -38,20 +38,20 @@
    "parties": "Sudanese Armed Forces (SAF) vs Rapid Support Forces (RSF)",
    "src": [
     [
+     "The Defense Post, 11 Dec 2026",
+     "https://thedefensepost.com/2026/12/11/sudan-truce-imposed-outside/"
+    ],
+    [
      "Radio Tamazuj, 10 Dec 2026",
      "https://www.radiotamazuj.org/en/news/article/un-sudan-hostilities-killing-civilians-displacing-thousands"
     ],
     [
      "Sudan Tribune, 9 Dec 2026",
      "https://sudantribune.com/article/322188"
-    ],
-    [
-     "Sudan Tribune, 8 Dec 2026",
-     "https://sudantribune.com/article/322117"
     ]
    ],
    "title": "Sudan civil war",
-   "summary": "The army has the momentum in Kordofan and Blue Nile, and army chief Abdel Fattah al-Burhan said on 7 December the war ends only if the RSF surrenders or is defeated. Civilians keep paying the price: the UN said attacks on at least 10 villages in South Kordofan’s Abbasiya locality on 7 December reportedly killed more than 20 people, and IOM estimates nearly 440,000 people have fled the Kordofan region since late October. Sudan also told the UN on 9 December of RSF forces massing across the Ethiopian border.",
+   "summary": "The army has the momentum in Kordofan and Blue Nile. After a US call for a ceasefire, army chief Abdel Fattah al-Burhan said on 11 December the army would not accept a truce imposed from outside and told RSF fighters to gather in designated areas and hand over their weapons. Civilians keep paying the price: the UN said attacks on at least 10 villages in South Kordofan on 7 December reportedly killed more than 20 people, and IOM estimates nearly 440,000 people have fled Kordofan since late October.",
    "where": "Africa"
   },
   {
@@ -86,20 +86,20 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
-     "Times of Israel live, 11 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-11-2026/"
+     "AFP via Inquirer, 12 Dec 2026",
+     "https://newsinfo.inquirer.net/2356494/saudi-led-coalition-intercepts-houthi-missiles-drones"
     ],
     [
-     "Al Jazeera, 11 Dec 2026",
-     "https://www.aljazeera.com/middle-east/"
+     "Reuters via ThePrint, 12 Dec 2026",
+     "https://theprint.in/world/yemens-houthis-threaten-attacks-on-riyadh-financial-district-jeddah-port/3124453/"
     ],
     [
-     "AP via CP24, 9 Dec 2026",
-     "https://www.cp24.com/news/world/2026/12/09/iran-backed-houthis-hit-a-saudi-skyscraper-and-other-mideast-news/"
+     "Middle East Eye live, 12 Dec 2026",
+     "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year, and Houthi forces have advanced to within about 60 km of Aden while tightening restrictions on besieged Taiz. The war is spilling into Saudi Arabia: after a Houthi projectile hit Riyadh’s Kingdom Tower on 9 December, wounding 13, the Houthis on 11 December told people to evacuate Jeddah port and towers in Riyadh’s financial district, calling Jeddah a target in response to Saudi strikes on Hodeidah port. Saudi Arabia has answered with air strikes in Yemen.",
+   "summary": "Full-scale fighting resumed this year, and Houthi forces have advanced to within about 60 km of Aden; Yemeni authorities said a Houthi attack on Aden’s coast guard killed four people on 12 December. The war has spilled into Saudi Arabia: after the Houthis said Saudi-led strikes had killed more than 50 people in Sanaa, Saada and Hodeidah, they ordered evacuations of Riyadh’s financial district and Jeddah port on 11 December. The coalition said it intercepted ballistic missiles and drones fired at Riyadh on 12 December, while the Houthis claimed attacks on Jeddah port and an oil pipeline station.",
    "where": "Middle East"
   },
   {
@@ -112,20 +112,20 @@
    "parties": "United States and Israel vs Iran",
    "src": [
     [
+     "Straits Daily Brief, 13 Dec 2026",
+     "https://straits.live/briefs/2026-12-13"
+    ],
+    [
+     "Khaleej Times live, 12 Dec 2026",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026"
+    ],
+    [
      "Khaleej Times live, 11 Dec 2026",
      "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-11-2026"
-    ],
-    [
-     "Critical Threats Iran Update via Mezha, 11 Dec 2026",
-     "https://mezha.net/eng/news/mezha-73b4f71e23129ad678218b15_iran_update_"
-    ],
-    [
-     "Al Jazeera, 9 Dec 2026",
-     "https://aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026; the two sides still exchange strikes at a lower intensity, and the Strait of Hormuz remains largely closed while the US blockades Iranian ports. The US military said on 11 December that 170 commercial vessels have been redirected under the blockade, and Iran said ships calling at Israeli ports will be barred from Hormuz for two years. Inside Iran, energy shortages led authorities to suspend in-person classes in most provinces on 10 December, prompting student protests.",
+   "summary": "US and Israeli strikes began on 28 February 2026; the two sides still exchange strikes at a lower intensity, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. UKMTO says traffic is about 80% below pre-war levels, and reported an unidentified projectile hitting an outbound tanker off Khasab, Oman, on 11 December; Iran’s Revolutionary Guards have claimed further tankers hit mines, without confirmation. US Treasury Secretary Scott Bessent said on 12 December the blockade has cut off Iran’s oil exports to China.",
    "where": "Middle East"
   },
   {
@@ -138,20 +138,20 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
+     "Times of Israel live, 12 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-12-2026/"
+    ],
+    [
      "Al Jazeera, 11 Dec 2026",
      "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
     ],
     [
-     "Times of Israel live, 10 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-10-2026/"
-    ],
-    [
-     "Reuters via US News, 9 Dec 2026",
-     "https://www.usnews.com/news/world/articles/2026-12-09/israeli-airstrike-kills-two-in-gaza-as-heavy-rains-soak-tent-encampments"
+     "UN News, 10 Dec 2026",
+     "https://news.un.org/en/story/2026/12/1168981"
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. Al Jazeera reported that Israeli attacks killed at least nine Palestinians in Gaza on 11 December, the first day of Gadi Eisenkot’s new government. A winter storm has flooded displacement camps, and on 10 December three people, including a 14-year-old, died when a wall and part of a building collapsed in Gaza City, medics said.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. Palestinian media reported nine people killed in Israeli strikes on 11 December and four more overnight into 12 December in Khan Younis and Gaza City; the Israeli military said it killed eight Hamas members over a day. Winter storms have flooded displacement camps, and building collapses in Gaza City have killed several people since 9 December.",
    "where": "Middle East"
   },
   {
@@ -366,20 +366,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
-     "Khaleej Times live, 11 Dec 2026",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-11-2026"
+     "AFP via Arab News, 13 Dec 2026",
+     "https://www.arabnews.com/middle-east/hezbollah-supporters-hold-fresh-anti-government-rally-in-central-beirut-3016269"
+    ],
+    [
+     "Al Jazeera, 12 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
     ],
     [
      "Al Jazeera, 10 Dec 2026",
      "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
-    ],
-    [
-     "Reuters via TimesLIVE, 10 Dec 2026",
-     "https://www.timeslive.co.za/news/world/2026-12-10-hezbollah-protests-force-lebanon-cabinet-to-postpone-meeting/"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have blocked roads in protest at the referral of an explosives case involving 13 Hezbollah members to the Judicial Council; on 10 December protests forced the cabinet to postpone its meeting. On 11 December protests spread to areas outside Hezbollah’s traditional strongholds, and Prime Minister Nawaf Salam again said the government would not back down.",
+   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have protested daily against the referral of an explosives case involving 13 Hezbollah members to the Judicial Council, blocking roads and preventing a cabinet meeting on 10 December. On 12 December, the 12th day, several hundred supporters rallied in central Beirut’s Hamra district as security forces deployed; the government says it remains committed to bringing all weapons under state control.",
    "where": "Middle East"
   },
   {
