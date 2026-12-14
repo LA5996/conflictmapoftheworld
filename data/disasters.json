@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Curated items. The map also shows live earthquakes of magnitude 5.5+ from the US Geological Survey.",
  "items": [
+  {
+   "id": "chn-gansu-quake",
+   "title": "Deadly earthquake in Gansu, China",
+   "type": "earthquake",
+   "region": "Asia",
+   "where": "Huining County, Gansu, China",
+   "lon": 105.05,
+   "lat": 35.69,
+   "date": "2026-12-14",
+   "summary": "An earthquake struck Huining County in Gansu province at 5:13 a.m. on 14 December; USGS put it at magnitude 5.4 and Chinese authorities at 5.8. State broadcaster CCTV reported at least 61 dead, including deaths in neighbouring Ningxia, with dozens trapped under collapsed buildings in sub-zero temperatures.",
+   "src": [
+    [
+     "CNN via KRDO, 14 Dec 2026",
+     "https://krdo.com/news/2026/12/13/scores-killed-by-earthquake-in-china-dozens-trapped-in-freezing-conditions/"
+    ],
+    [
+     "AP via VIN News, 14 Dec 2026",
+     "https://vinnews.com/2026/12/13/strong-earthquake-in-northwest-china-kills-at-least-39/"
+    ]
+   ]
+  },
   {
    "id": "ecu-elnino-floods",
    "title": "El Niño floods and landslides in Ecuador",

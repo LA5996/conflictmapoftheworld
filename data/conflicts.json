@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "Kyiv Independent, 13 Dec 2026",
+     "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"
+    ],
+    [
      "Kyiv Independent, 12 Dec 2026",
      "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
     ],
     [
      "AFP via Malay Mail, 12 Dec 2026",
      "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
-    ],
-    [
-     "Al Jazeera, 11 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russian attacks killed 31 people and injured 92 across Ukraine in the day to 12 December, local authorities said, 27 of them in Zaporizhzhia region, where strikes hit two buses on 11 December. The same day a car bomb in central Kyiv killed four people, including senior military officials, according to Ukrainian authorities. Russia launched 151 drones overnight into 12 December, and the Air Force said 134 were shot down or suppressed.",
+   "summary": "The toll from Russian strikes on two buses in Zaporizhzhia on 11 December has risen to 27, including a 17-year-old, and a car bomb in Kyiv that day killed four people, including senior military officials. Strikes continued at a lower level: attacks killed two people and injured 23 in the day to 13 December as Russia launched 105 drones overnight. Ukrainian officials say Russia used nearly 1,740 drones, about 1,500 glide bombs and more than 80 missiles in the week to 13 December.",
    "where": "Europe"
   },
   {
@@ -38,20 +38,20 @@
    "parties": "Sudanese Armed Forces (SAF) vs Rapid Support Forces (RSF)",
    "src": [
     [
+     "Darfur24, 13 Dec 2026",
+     "https://darfur24.com/en/2026/12/13/drone-strike-kills-14-wounds-six-in-south-darfur/"
+    ],
+    [
      "The Defense Post, 11 Dec 2026",
      "https://thedefensepost.com/2026/12/11/sudan-truce-imposed-outside/"
     ],
     [
      "Radio Tamazuj, 10 Dec 2026",
      "https://www.radiotamazuj.org/en/news/article/un-sudan-hostilities-killing-civilians-displacing-thousands"
-    ],
-    [
-     "Sudan Tribune, 9 Dec 2026",
-     "https://sudantribune.com/article/322188"
     ]
    ],
    "title": "Sudan civil war",
-   "summary": "The army has the momentum in Kordofan and Blue Nile. After a US call for a ceasefire, army chief Abdel Fattah al-Burhan said on 11 December the army would not accept a truce imposed from outside and told RSF fighters to gather in designated areas and hand over their weapons. Civilians keep paying the price: the UN said attacks on at least 10 villages in South Kordofan on 7 December reportedly killed more than 20 people, and IOM estimates nearly 440,000 people have fled Kordofan since late October.",
+   "summary": "The army has the momentum in Kordofan and Blue Nile, and army chief Abdel Fattah al-Burhan said on 11 December it would not accept a truce imposed from outside. Drone warfare is taking a heavy civilian toll: local sources told Darfur24 that drone strikes in South Darfur on 10–11 December, one believed to be by the army, killed at least 18 people. The UN said attacks on villages in South Kordofan on 7 December killed more than 20, and IOM estimates nearly 440,000 people have fled Kordofan since late October.",
    "where": "Africa"
   },
   {
@@ -86,20 +86,20 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
-     "AFP via Inquirer, 12 Dec 2026",
-     "https://newsinfo.inquirer.net/2356494/saudi-led-coalition-intercepts-houthi-missiles-drones"
+     "AP via US News, 13 Dec 2026",
+     "https://www.usnews.com/news/world/articles/2026-12-13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news"
     ],
     [
-     "Reuters via ThePrint, 12 Dec 2026",
-     "https://theprint.in/world/yemens-houthis-threaten-attacks-on-riyadh-financial-district-jeddah-port/3124453/"
+     "Al Jazeera, 13 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
     ],
     [
-     "Middle East Eye live, 12 Dec 2026",
-     "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline"
+     "Middle East Eye live, 13 Dec 2026",
+     "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-133-air-attacks-yemen"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year, and Houthi forces have advanced to within about 60 km of Aden; Yemeni authorities said a Houthi attack on Aden’s coast guard killed four people on 12 December. The war has spilled into Saudi Arabia: after the Houthis said Saudi-led strikes had killed more than 50 people in Sanaa, Saada and Hodeidah, they ordered evacuations of Riyadh’s financial district and Jeddah port on 11 December. The coalition said it intercepted ballistic missiles and drones fired at Riyadh on 12 December, while the Houthis claimed attacks on Jeddah port and an oil pipeline station.",
+   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden, and fighting around besieged Taiz has intensified. The war has spilled into Saudi Arabia: the Houthis claimed attacks on Riyadh, Jeddah port and an oil pipeline on 12 December, and the Saudi-led coalition said it downed another drone heading for Riyadh on 13 December. The Houthis said Saudi strikes on 13 December killed at least nine people, including six children, in Saada, and that the coalition carried out 133 air strikes in 24 hours.",
    "where": "Middle East"
   },
   {
@@ -138,12 +138,12 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "Times of Israel live, 12 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-12-2026/"
+     "Arab News, 13 Dec 2026",
+     "https://www.arabnews.com/middle-east/gaza-civil-defense-says-israeli-strikes-kill-7-including-young-girl-3016346"
     ],
     [
-     "Al Jazeera, 11 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
+     "Times of Israel live, 12 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-12-2026/"
     ],
     [
      "UN News, 10 Dec 2026",
@@ -151,7 +151,7 @@
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes. Palestinian media reported nine people killed in Israeli strikes on 11 December and four more overnight into 12 December in Khan Younis and Gaza City; the Israeli military said it killed eight Hamas members over a day. Winter storms have flooded displacement camps, and building collapses in Gaza City have killed several people since 9 December.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes; at least 1,735 Palestinians have been reported killed since it began. On 13 December Gaza’s civil defence said Israeli strikes killed seven people, including a seven-year-old girl, three of them near UNRWA facilities in Deir el-Balah; Israel said it targeted a militant there and is reviewing the incident. Winter storms have flooded displacement camps and caused deadly building collapses in Gaza City.",
    "where": "Middle East"
   },
   {
@@ -366,12 +366,12 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
-     "AFP via Arab News, 13 Dec 2026",
-     "https://www.arabnews.com/middle-east/hezbollah-supporters-hold-fresh-anti-government-rally-in-central-beirut-3016269"
+     "AFP via Asharq Al-Awsat, 13 Dec 2026",
+     "https://english.aawsat.com/arab-world/5352260-pro-hezbollah-protesters-rally-against-lebanese-govt-13th-day"
     ],
     [
-     "Al Jazeera, 12 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march"
+     "Arab News, 13 Dec 2026",
+     "https://www.arabnews.pk/middle-east/pro-hezbollah-protesters-rally-against-govt-for-13th-day-3009872"
     ],
     [
      "Al Jazeera, 10 Dec 2026",
@@ -379,7 +379,7 @@
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have protested daily against the referral of an explosives case involving 13 Hezbollah members to the Judicial Council, blocking roads and preventing a cabinet meeting on 10 December. On 12 December, the 12th day, several hundred supporters rallied in central Beirut’s Hamra district as security forces deployed; the government says it remains committed to bringing all weapons under state control.",
+   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have protested daily against the referral of a half-tonne Hezbollah explosives case to the Judicial Council, blocking roads and forcing a cabinet meeting to be postponed on 10 December. Protests were smaller on 13 December, the 13th day, with a women’s rally near the government palace in Beirut and a car convoy near Tyre.",
    "where": "Middle East"
   },
   {
