@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "note": "",
  "items": [
+  {
+   "id": "col-padilla",
+   "title": "Gunmen kill at least 14 at a gathering in Cauca, Colombia",
+   "type": "criminal",
+   "region": "Americas",
+   "where": "Padilla, Cauca, Colombia",
+   "lon": -76.31,
+   "lat": 3.22,
+   "date": "2026-12-14",
+   "summary": "Late on 13 December gunmen burst into a house in rural Padilla, where young people had gathered for a party, and opened fire, killing at least 14 people and injuring others, officials said. Drug gangs and the FARC-EMC rebel group are fighting over trafficking routes in Cauca; President Abelardo de la Espriella said the attack is under investigation.",
+   "src": [
+    [
+     "AP via NBC News, 14 Dec 2026",
+     "https://www.nbcnews.com/world/south-america/gunmen-kill-least-14-attack-southwestern-colombia-rcna614615"
+    ],
+    [
+     "Al Jazeera, 14 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
+    ]
+   ]
+  },
   {
    "id": "usa-milwaukee-mosque",
    "title": "Shooting at a mosque in Milwaukee",

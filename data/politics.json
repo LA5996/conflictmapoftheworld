@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "note": "",
  "items": [
   {
@@ -24,6 +24,31 @@
     [
      "JNS, 10 Dec 2026",
      "https://www.jns.org/news/israel-news/edit-hold-hold-knesset-approves-eisenkot-government-ousting-netanyahu"
+    ]
+   ]
+  },
+  {
+   "id": "nga-election",
+   "title": "Nigeria general election on 16 January",
+   "type": "upcoming",
+   "region": "Africa",
+   "where": "Nigeria",
+   "lon": 7.49,
+   "lat": 9.06,
+   "date": "2027-01-16",
+   "summary": "Nigerians vote on 16 January 2027 for president, vice president and all 469 seats in the National Assembly; state governors and assemblies follow on 6 February. Incumbent Bola Ahmed Tinubu is seeking a second term, and it is the first national vote under a new Electoral Act passed in February 2026.",
+   "src": [
+    [
+     "INEC, Dec 2026",
+     "https://www.inecnigeria.org/elections/calendar"
+    ],
+    [
+     "allAfrica (The Conversation), 14 Dec 2026",
+     "https://allafrica.com/stories/202612140018.html"
+    ],
+    [
+     "CFR, 14 Dec 2026",
+     "https://www.cfr.org/articles/ten-elections-to-watch-in-2027"
     ]
    ]
   },

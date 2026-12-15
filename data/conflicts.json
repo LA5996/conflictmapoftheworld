@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "Kyiv Independent, 14 Dec 2026",
+     "https://kyivindependent.com/russian-attacks-kill-3-injure-29-across-ukraine-over-past-day-as-russian-forces-strike-hospital-in-zaporizhzhia/"
+    ],
+    [
+     "Kyiv Post via Khanlist, 14 Dec 2026",
+     "https://khanlist.com/story/russian-strikes-kill-4-injure-21-in-dnipro-region-6633aa54"
+    ],
+    [
      "Kyiv Independent, 13 Dec 2026",
      "https://kyivindependent.com/russian-attacks-kill-2-injure-23-across-ukraine-over-past-day-as-moscow-launches-105-drones-overnight/"
-    ],
-    [
-     "Kyiv Independent, 12 Dec 2026",
-     "https://kyivindependent.com/russian-attacks-kill-31-injure-92-across-ukraine-over-past-day-as-russia-strikes-zaporizhzhia-public-transport/"
-    ],
-    [
-     "AFP via Malay Mail, 12 Dec 2026",
-     "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "The toll from Russian strikes on two buses in Zaporizhzhia on 11 December has risen to 27, including a 17-year-old, and a car bomb in Kyiv that day killed four people, including senior military officials. Strikes continued at a lower level: attacks killed two people and injured 23 in the day to 13 December as Russia launched 105 drones overnight. Ukrainian officials say Russia used nearly 1,740 drones, about 1,500 glide bombs and more than 80 missiles in the week to 13 December.",
+   "summary": "Russian strikes continue daily after the deadliest attacks in months, when strikes on two buses in Zaporizhzhia on 11 December killed 27 people. Attacks killed three people and injured 29 in the day to 14 December, including a strike on a hospital in Zaporizhzhia, and on 14 December strikes on Dnipro and its region, including on a train and railway infrastructure, killed four and injured 21, regional officials said. Russia launched 123 drones overnight into 14 December, 99 of them jet-powered.",
    "where": "Europe"
   },
   {
@@ -86,20 +86,20 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
+     "Just Security, 14 Dec 2026",
+     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    ],
+    [
+     "Times of Israel live, 14 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-14-2026/"
+    ],
+    [
      "AP via US News, 13 Dec 2026",
      "https://www.usnews.com/news/world/articles/2026-12-13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news"
-    ],
-    [
-     "Al Jazeera, 13 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies"
-    ],
-    [
-     "Middle East Eye live, 13 Dec 2026",
-     "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-carried-out-133-air-attacks-yemen"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden, and fighting around besieged Taiz has intensified. The war has spilled into Saudi Arabia: the Houthis claimed attacks on Riyadh, Jeddah port and an oil pipeline on 12 December, and the Saudi-led coalition said it downed another drone heading for Riyadh on 13 December. The Houthis said Saudi strikes on 13 December killed at least nine people, including six children, in Saada, and that the coalition carried out 133 air strikes in 24 hours.",
+   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden, and fighting around besieged Taiz has intensified. Saudi-led strikes have escalated: the Houthis said a strike on a prison in northern Yemen on 11 December killed more than 50 people and one on a hospital in Hodeidah province on 14 December killed seven. The Houthis keep firing at Saudi Arabia and on 14 December again warned people to leave Jeddah port; Saudi Crown Prince Mohammed bin Salman skipped the G20 summit because of the fighting.",
    "where": "Middle East"
   },
   {
@@ -112,20 +112,20 @@
    "parties": "United States and Israel vs Iran",
    "src": [
     [
+     "Khaleej Times live, 14 Dec 2026",
+     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-14-2026"
+    ],
+    [
+     "Just Security, 14 Dec 2026",
+     "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+    ],
+    [
      "Straits Daily Brief, 13 Dec 2026",
      "https://straits.live/briefs/2026-12-13"
-    ],
-    [
-     "Khaleej Times live, 12 Dec 2026",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-12-2026"
-    ],
-    [
-     "Khaleej Times live, 11 Dec 2026",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-11-2026"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026; the two sides still exchange strikes at a lower intensity, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. UKMTO says traffic is about 80% below pre-war levels, and reported an unidentified projectile hitting an outbound tanker off Khasab, Oman, on 11 December; Iran’s Revolutionary Guards have claimed further tankers hit mines, without confirmation. US Treasury Secretary Scott Bessent said on 12 December the blockade has cut off Iran’s oil exports to China.",
+   "summary": "US and Israeli strikes began on 28 February 2026; exchanges continue at a lower intensity, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. On 14 December Iran said mines had hit five tankers, which the US denied; Iran’s Revolutionary Guards said the US struck a tower on Hengam Island, and Kuwait said it intercepted hostile drones. President Trump said the US ‘may go offensive’, while Saudi Arabia’s defence minister urged him to ease tensions.",
    "where": "Middle East"
   },
   {
@@ -300,6 +300,10 @@
    "parties": "Government forces vs opposition SPLA-IO and allied militias; local armed groups",
    "src": [
     [
+     "allAfrica, 14 Dec 2026",
+     "https://allafrica.com/stories/202612140132.html"
+    ],
+    [
      "Al Jazeera, 14 Nov 2026",
      "https://www.aljazeera.com/news/2026/11/14/south-sudan-postpones-first-ever-national-elections-until-february"
     ],
@@ -309,7 +313,7 @@
     ]
    ],
    "title": "South Sudan",
-   "summary": "Government–opposition fighting has escalated since late 2025, alongside deadly local clashes such as one in Ruweng that killed 23 on 8 November. National elections, the first since independence, were postponed in November from 22 December to 11 February 2027.",
+   "summary": "Government–opposition fighting has escalated since late 2025, alongside deadly local clashes such as one in Ruweng that killed 23 on 8 November. On 14 December the UN warned that insecurity, floods and blocked aid put about 111,000 people at risk of famine in 2027, and said at least 40 aid workers and contractors have reportedly been killed. National elections, the first since independence, are now set for 11 February 2027.",
    "where": "Africa"
   },
   {
@@ -366,20 +370,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
+     "Al Jazeera, 14 Dec 2026",
+     "https://www.aljazeera.com/middle-east/"
+    ],
+    [
+     "Times of Israel live, 14 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-14-2026/"
+    ],
+    [
      "AFP via Asharq Al-Awsat, 13 Dec 2026",
      "https://english.aawsat.com/arab-world/5352260-pro-hezbollah-protesters-rally-against-lebanese-govt-13th-day"
-    ],
-    [
-     "Arab News, 13 Dec 2026",
-     "https://www.arabnews.pk/middle-east/pro-hezbollah-protesters-rally-against-govt-for-13th-day-3009872"
-    ],
-    [
-     "Al Jazeera, 10 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have protested daily against the referral of a half-tonne Hezbollah explosives case to the Judicial Council, blocking roads and forcing a cabinet meeting to be postponed on 10 December. Protests were smaller on 13 December, the 13th day, with a women’s rally near the government palace in Beirut and a car convoy near Tyre.",
+   "summary": "Despite the November 2024 ceasefire, Israel keeps striking targets in southern and eastern Lebanon, saying it is stopping Hezbollah from rearming. Since 1 December Hezbollah supporters have protested daily against the referral of a half-tonne Hezbollah explosives case to the Judicial Council, forcing a cabinet meeting to be postponed on 10 December. On 14 December protesters blocked access to the central bank in Beirut, and the bank’s governor warned the protests could affect economic stability.",
    "where": "Middle East"
   },
   {
