@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Curated items. The map also shows live earthquakes of magnitude 5.5+ from the US Geological Survey.",
  "items": [
   {
@@ -11,7 +11,7 @@
    "lon": 105.05,
    "lat": 35.69,
    "date": "2026-12-14",
-   "summary": "An earthquake struck Huining County in Gansu province at 5:13 a.m. on 14 December; USGS put it at magnitude 5.4 and Chinese authorities at 5.8. Officials said at least 62 people died, 60 in Gansu and two in neighbouring Ningxia, and 121 were injured; more than 6,300 homes were damaged or destroyed. Rescuers worked in sub-zero temperatures, and officials said by evening the search was largely over.",
+   "summary": "An earthquake struck Huining County in Gansu province at 5:13 a.m. on 14 December; USGS put it at magnitude 5.4 and Chinese authorities at 5.8. Officials said at least 62 people died, 60 in Gansu and two in neighbouring Ningxia, and more than 6,300 homes were damaged or destroyed. Relief teams have been bringing supplies to displaced survivors in freezing temperatures.",
    "src": [
     [
      "BNO News, 15 Dec 2026",
@@ -22,8 +22,8 @@
      "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining"
     ],
     [
-     "AP via ABC7, 15 Dec 2026",
-     "https://abc7ny.com/story/54-magnitude-earthquake-northwest-china-kills-least-39-people/20159573/"
+     "Democracy Now!, 15 Dec 2026",
+     "https://democracynow.org/2026/12/15/headlines"
     ]
    ]
   },
@@ -70,23 +70,6 @@
     [
      "PAHO, 10 Nov 2026",
      "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-10-november-2026"
-    ]
-   ]
-  },
-  {
-   "id": "khm-floods",
-   "title": "Flash floods across Cambodia",
-   "type": "flood",
-   "region": "Asia",
-   "where": "Cambodia",
-   "lon": 104.9,
-   "lat": 12.6,
-   "date": "2026-11-01",
-   "summary": "Flash floods from heavy rain affected nearly 45,000 families across Cambodia, and more than 3,600 families had to move to higher ground.",
-   "src": [
-    [
-     "GLIDEnumber disaster register",
-     "https://glidenumber.net/glide/public"
     ]
    ]
   },

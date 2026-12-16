@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-16",
  "note": "",
  "items": [
+  {
+   "id": "us-in-trade-deal",
+   "title": "US and India sign a trade deal",
+   "type": "trade-deal",
+   "region": "Asia",
+   "where": "India",
+   "lon": 77.21,
+   "lat": 28.61,
+   "to": [
+    -77.04,
+    38.9
+   ],
+   "toName": "United States",
+   "date": "2026-12-14",
+   "summary": "On 14 December, on the sidelines of the G20 in Florida, the US and India signed a trade deal that President Trump said was worth at least $500 billion, including Indian purchases of Boeing aircraft. India committed to cut or remove tariffs on US industrial goods and many farm products, and the two sides target $500 billion in annual trade by 2030. Final US tariff rates on Indian goods have not been published; India currently faces a 17% rate.",
+   "src": [
+    [
+     "Reuters via Express Tribune, 15 Dec 2026",
+     "https://tribune.com.pk/story/2645673/trump-signs-trade-deal-with-india-targets-500b-bilateral-trade-by-2030"
+    ],
+    [
+     "Afreeque, 15 Dec 2026",
+     "https://afreeque.com/en/news/us-and-india-agree-on-17-tariff"
+    ]
+   ]
+  },
   {
    "id": "us-iran-sanctions-dec",
    "title": "New US sanctions on Iran oil shipping network",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "",
  "items": [
   {
@@ -180,23 +180,6 @@
     [
      "EWN (AFP), 17 Nov 2026",
      "https://www.ewn.co.za/2026/11/17/17-killed-in-south-sudan-revenge-attack"
-    ]
-   ]
-  },
-  {
-   "id": "col-tibu",
-   "title": "Wave of violence in Catatumbo",
-   "type": "criminal",
-   "region": "Americas",
-   "where": "Tibú, Norte de Santander, Colombia",
-   "lon": -72.73,
-   "lat": 8.64,
-   "date": "2026-11-16",
-   "summary": "Clashes between armed groups set off a new wave of violence in the Catatumbo region, forcing residents of Tibú to flee. AFP reported about 100 deaths in the latest surge.",
-   "src": [
-    [
-     "Última Hora (AFP), 16 Nov 2026",
-     "https://www.ultimahora.com/ola-de-violencia-deja-100-muertos-en-colombia"
     ]
    ]
   }
