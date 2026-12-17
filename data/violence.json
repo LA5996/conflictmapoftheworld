@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "",
  "items": [
   {
@@ -146,40 +146,6 @@
     [
      "Al Jazeera, 27 Nov 2026",
      "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
-    ]
-   ]
-  },
-  {
-   "id": "nga-gwoza",
-   "title": "Boko Haram attacks army in southern Borno",
-   "type": "insurgent",
-   "region": "Africa",
-   "where": "Gwoza, Borno State, Nigeria",
-   "lon": 13.69,
-   "lat": 11.08,
-   "date": "2026-11-17",
-   "summary": "Boko Haram fighters attacked along the Yamtake road in Gwoza local government area, part of a renewed wave of assaults on military positions in southern Borno.",
-   "src": [
-    [
-     "Sahara Reporters, 17 Nov 2026",
-     "https://saharareporters.com/2026/11/17/breaking-boko-haram-resumes-attacks-southern-borno-targets-nigerian-military-bases"
-    ]
-   ]
-  },
-  {
-   "id": "ssd-tonj",
-   "title": "Revenge attack kills 17 in Warrap State",
-   "type": "communal",
-   "region": "Africa",
-   "where": "Tonj East, Warrap State, South Sudan",
-   "lon": 29.1,
-   "lat": 7.4,
-   "date": "2026-11-17",
-   "summary": "A local official said 17 people were killed and 23 wounded in the latest revenge attack in Tonj East county, ahead of national elections set for 22 December.",
-   "src": [
-    [
-     "EWN (AFP), 17 Nov 2026",
-     "https://www.ewn.co.za/2026/11/17/17-killed-in-south-sudan-revenge-attack"
     ]
    ]
   }
