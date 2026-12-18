@@ -1,7 +1,32 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "note": "",
  "items": [
+  {
+   "id": "phl-duterte",
+   "title": "Philippine Senate convicts Vice President Sara Duterte",
+   "type": "legal",
+   "region": "Asia",
+   "where": "Manila, Philippines",
+   "lon": 120.98,
+   "lat": 14.6,
+   "date": "2026-12-17",
+   "summary": "On 17 December the Senate, sitting as an impeachment court, voted 15–4 with one abstention to convict Vice President Sara Duterte over unexplained wealth, one vote above the threshold. She is removed from office and barred from public office for life, the first Philippine vice president to be removed; her lawyers are challenging the vote threshold.",
+   "src": [
+    [
+     "Philippine News Agency, 17 Dec 2026",
+     "https://www.pna.gov.ph/article/senate-court-convicts-vp-sara-bars-her-from-public-office"
+    ],
+    [
+     "SunStar, 17 Dec 2026",
+     "https://www.sunstar.com.ph/manila/sara-duterte-the-verdict"
+    ],
+    [
+     "Latin Times, 17 Dec 2026",
+     "https://www.latintimes.com/philippine-senate-convicts-sara-duterte-602941"
+    ]
+   ]
+  },
   {
    "id": "isr-government",
    "title": "Eisenkot sworn in as Israel’s prime minister",

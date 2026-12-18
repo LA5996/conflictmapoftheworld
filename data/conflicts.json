@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
-     "Kyiv Independent, 16 Dec 2026",
-     "https://kyivindependent.com/russian-attacks-kill-15-injure-58-across-ukraine-over-past-day-as-entire-family-killed-in-kirovohrad-oblast-strike/"
+     "Kyiv Independent, 17 Dec 2026",
+     "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/"
     ],
     [
-     "Kyiv Independent, 16 Dec 2026",
-     "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/"
+     "Al Jazeera, 17 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions"
     ],
     [
-     "Just Security, 16 Dec 2026",
-     "https://justsecurity.org/179053/early-edition-december-16-2026"
+     "Just Security, 15 Dec 2026",
+     "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russian attacks killed 15 people and injured 58 across Ukraine in the day to 16 December, including seven killed in a ballistic missile strike on Kyiv on 15 December and three members of one family in Kropyvnytskyi. Daytime missile and drone strikes on Kharkiv on 16 December killed at least three and injured 23. At the same time a large US-brokered prisoner exchange is under way in Belarus: 1,000 prisoners were swapped on 15 December, with more than 3,000 expected in total.",
+   "summary": "Russian attacks killed 12 people and injured 73 across Ukraine in the day to 17 December, including four in Zaporizhzhia region, among them a 10-year-old girl, and more in Kharkiv; power was out in seven regions after strikes on the energy grid. A US-brokered prisoner exchange of more than 3,000 people is under way, and President Trump said Russia agreed to a nine-day holiday ceasefire covering Christmas, New Year and Orthodox Christmas. The EU agreed its 22nd sanctions package and extended its economic sanctions to three years.",
    "where": "Europe"
   },
   {
@@ -112,20 +112,20 @@
    "parties": "United States and Israel vs Iran",
    "src": [
     [
+     "Just Security via NewsAgent, 17 Dec 2026",
+     "https://newsagentdata.com/news/a/1408274289-early-edition-december-17-2026"
+    ],
+    [
      "Gulf News, 16 Dec 2026",
      "https://gulfnews.com/uae/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-16-1.500786384"
     ],
     [
      "ABC News live, 16 Dec 2026",
      "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
-    ],
-    [
-     "Dawn live, 16 Dec 2026",
-     "https://www.dawn.com/live/iran-israel-war"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026; exchanges continue at a lower intensity, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. Attacks on shipping widened on 16 December: UKMTO reported a tanker attacked off the Saudi coast, Iraq said drones hit two tankers near Basra, and Iran’s Revolutionary Guards said four tankers were on fire in Hormuz. The US says 25 Americans have now died in the war.",
+   "summary": "US and Israeli strikes began on 28 February 2026; exchanges continue at a lower intensity, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. Attacks on shipping keep spreading: on 16 December tankers were hit off Saudi Arabia and near Basra in Iraq, and on 17 December Iran’s Revolutionary Guards said two tankers exploded and caught fire after hitting mines in the east of the strait. The US says 25 Americans have died in the war.",
    "where": "Middle East"
   },
   {
@@ -370,20 +370,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
-     "Just Security, 15 Dec 2026",
-     "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+     "Al Jazeera, 15 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse"
+    ],
+    [
+     "The National, 18 Dec 2026",
+     "https://www.thenationalnews.com/podcasts/beyond-the-headlines/2026/12/18/how-will-lebanon-manage-its-stand-off-with-hezbollah/"
     ],
     [
      "Democracy Now!, 15 Dec 2026",
-     "https://democracynow.org/2026/12/15/headlines"
-    ],
-    [
-     "Al Jazeera, 15 Dec 2026",
-     "https://www.aljazeera.com/middle-east/"
+     "https://www.democracynow.org/2026/12/15/headlines/israels_new_government_launches_attacks_on_lebanon_as_hezbollah_supporters_expand_protests"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "On 14 December Israel struck what it said were underground Hezbollah weapons sites in the Bekaa Valley, the first strikes on Lebanon under Gadi Eisenkot’s government and the first in the Bekaa since September. Since 1 December Hezbollah supporters have protested daily against the referral of a Hezbollah explosives case to the Judicial Council; on 14 December they brought parts of Beirut to a halt near the central bank and the Interior Ministry.",
+   "summary": "Israel keeps striking targets in Lebanon, including the first Bekaa Valley strikes under Gadi Eisenkot’s government on 14 December. Hezbollah supporters have protested for more than two weeks against the referral of a Hezbollah explosives case to the Judicial Council, blocking access to the central bank and holding a sit-in outside Beirut’s main court on 15 December. Hezbollah has called a weekend rally in central Beirut, which its leader Naim Qassem will address.",
    "where": "Middle East"
   },
   {

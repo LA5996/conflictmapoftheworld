@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "",
  "items": [
   {
@@ -20,6 +20,27 @@
     [
      "Al Jazeera, 14 Dec 2026",
      "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
+    ]
+   ]
+  },
+  {
+   "id": "pak-pasni",
+   "title": "Separatists kill 10 civilians on Balochistan coastal highway",
+   "type": "insurgent",
+   "region": "Asia",
+   "where": "Pasni, Gwadar district, Balochistan, Pakistan",
+   "lon": 63.47,
+   "lat": 25.26,
+   "date": "2026-12-15",
+   "summary": "On 15 December separatist fighters opened fire on vehicles on the coastal highway near Pasni, killing at least 10 civilians and wounding three, Pakistan’s military said; a soldier and six attackers also died. The Balochistan Liberation Front said it had targeted navy and coastguard headquarters in the town.",
+   "src": [
+    [
+     "Al Jazeera via Yahoo, 16 Dec 2026",
+     "https://www.yahoo.com/news/world/articles/separatists-attack-highway-pakistan-balochistan-015616891.html"
+    ],
+    [
+     "Pajhwok, 16 Dec 2026",
+     "https://pajhwok.com/2026/12/16/10-civilians-killed-in-attack-on-vehicles-in-balochistan/"
     ]
    ]
   },

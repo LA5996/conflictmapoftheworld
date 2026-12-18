@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "note": "",
  "items": [
+  {
+   "id": "eu-ru-22nd",
+   "title": "EU agrees 22nd sanctions package on Russia",
+   "type": "sanctions",
+   "region": "Europe",
+   "where": "Brussels, Belgium",
+   "lon": 4.35,
+   "lat": 50.85,
+   "to": [
+    37.62,
+    55.75
+   ],
+   "toName": "Russia",
+   "date": "2026-12-14",
+   "summary": "EU foreign ministers agreed a 22nd package of sanctions on Russia on 14 December, covering energy and finance, cryptocurrency, Russian participation in sport and visa bans for former combatants, with formal adoption expected on 17 December. The EU also agreed to extend its economic sanctions for three years instead of renewing them every six months.",
+   "src": [
+    [
+     "Kyiv Independent, 14 Dec 2026",
+     "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/"
+    ],
+    [
+     "The Defense Post, 15 Dec 2026",
+     "https://thedefensepost.com/2026/12/15/eu-new-russia-sanctions/"
+    ]
+   ]
+  },
   {
    "id": "us-in-trade-deal",
    "title": "US and India sign a trade deal",
