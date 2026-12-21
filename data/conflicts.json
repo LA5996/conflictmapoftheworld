@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
-     "Kyiv Independent via Yahoo, 18 Dec 2026",
-     "https://www.yahoo.com/news/world/articles/russian-attacks-kill-5-injure-103854615.html"
+     "Kyiv Independent, 20 Dec 2026",
+     "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/"
+    ],
+    [
+     "Ukrinform, 20 Dec 2026",
+     "https://www.ukrinform.net/rubric-ato/4197295-russian-attacks-on-zaporizhzhia-kill-five-injure-nine-in-one-day.html"
     ],
     [
      "Just Security, 18 Dec 2026",
      "https://www.justsecurity.org/179779/early-edition-december-18-2026/"
-    ],
-    [
-     "Just Security, 15 Dec 2026",
-     "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russian attacks killed five people and injured at least 46 across Ukraine in the day to 18 December, including 20 wounded in Zaporizhzhia region, as Russia launched 192 drones overnight. Ukraine struck the Kerch bridge linking Crimea to Russia, halting traffic, and the Moscow-installed governor of occupied Luhansk said a Ukrainian strike on a minibus killed three people. President Trump said Russia agreed to a nine-day holiday ceasefire from late December, and a large prisoner exchange is under way.",
+   "summary": "Russian attacks killed seven people and injured at least 88, including four children, across Ukraine in the day to 20 December, regional authorities said; 65 of the injured were in Zaporizhzhia region, where officials reported five more deaths in the city later that day. Ukraine’s air force said Russia launched 311 drones overnight, and Ukraine again targeted the Kerch bridge and port in Crimea. President Trump has said Russia agreed to a nine-day holiday ceasefire, and a large prisoner exchange is under way.",
    "where": "Europe"
   },
   {
@@ -38,20 +38,20 @@
    "parties": "Sudanese Armed Forces (SAF) vs Rapid Support Forces (RSF)",
    "src": [
     [
+     "Al Jazeera, 20 Dec 2026",
+     "https://aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+    ],
+    [
      "AP via Sahel Blog, 18 Dec 2026",
      "https://alexthurston.substack.com/p/west-africa-horn-mena-links-for-12182026"
     ],
     [
-     "Al Jazeera, 15 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
-    ],
-    [
-     "The Defense Post, 15 Dec 2026",
-     "https://thedefensepost.com/2026/12/15/sudan-rsf-drones-ethiopia/"
+     "Radio Tamazuj, 14 Dec 2026",
+     "https://www.radiotamazuj.org/en/news/article/sudan-warns-of-rsf-military-build-up-along-eastern-border"
     ]
    ],
    "title": "Sudan civil war",
-   "summary": "The army has the momentum in Kordofan and Blue Nile and is striking deep into Darfur: Sudanese officials told AP that drone strikes on an RSF camp outside Nyala killed at least 160 fighters and wounded about 200, one of the deadliest attacks of the war; the RSF did not comment. The army also said RSF drones launched from Ethiopian territory hit Khartoum on 15 December, which Ethiopia denied. IOM estimates nearly 440,000 people have fled Kordofan since late October.",
+   "summary": "The army has the momentum in Kordofan and Blue Nile and is striking RSF-held Darfur: Sudanese officials told AP that drone strikes outside Nyala killed at least 160 RSF fighters, and on 19 December a drone hit a football pitch in a Nyala displacement camp, killing 13 civilians including four children, according to the rights group Emergency Lawyers, which blamed the army. OCHA said drone attacks on Nyala that day reportedly killed dozens. Tension is rising on the Ethiopian border, where the army says RSF fighters are massing near Gedaref; Ethiopia denies backing the RSF.",
    "where": "Africa"
   },
   {
@@ -86,20 +86,20 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
-     "AP via Local 10, 18 Dec 2026",
-     "https://www.local10.com/business/2026/12/18/iran-backed-houthi-rebels-say-an-airstrike-in-yemen-killed-2-children-and-other-mideast-news/"
+     "AP via WRVA, 20 Dec 2026",
+     "https://www.audacy.com/newsradiowrva/news/world/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee"
     ],
     [
-     "Middle East Eye live, 18 Dec 2026",
-     "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-shelling-kills-two-including-child-yemens-besieged-taiz"
+     "AP via Yahoo, 19 Dec 2026",
+     "https://ca.finance.yahoo.com/news/israeli-strike-kills-2-gaza-090210214.html"
     ],
     [
-     "CFR Global Conflict Tracker, 18 Dec 2026",
-     "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+     "Gulf News live, 20 Dec 2026",
+     "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden and have besieged Taiz since early October, where the UN says conditions are deteriorating rapidly. On 18 December the Houthis said a Saudi air strike in Taiz province killed two children, while the government said Houthi shelling killed two people, including a child, in western Taiz city. The Houthis have cut phone and internet services in Taiz, and the government is paying for Starlink access.",
+   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden and have besieged Taiz since early October, where the UN says conditions are deteriorating rapidly. The Saudi-led coalition and the Houthis are trading cross-border strikes: the Houthis said Saudi strikes killed at least 10 people in Sanaa on 19 December and four, including a child, in Hodeida on 20 December, while the coalition said the Houthis targeted power stations in Saudi Arabia’s Jazan region and a gas company in Jeddah. None of these claims could be independently verified.",
    "where": "Middle East"
   },
   {
@@ -112,20 +112,20 @@
    "parties": "United States and Israel vs Iran",
    "src": [
     [
-     "Just Security via NewsAgent, 17 Dec 2026",
-     "https://newsagentdata.com/news/a/1408274289-early-edition-december-17-2026"
+     "gCaptain, 18 Dec 2026",
+     "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
     ],
     [
-     "Gulf News, 16 Dec 2026",
-     "https://gulfnews.com/uae/middle-east-conflict-key-updates-for-uae-residents-this-evening-december-16-1.500786384"
+     "Al Jazeera, 17 Dec 2026",
+     "https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
     ],
     [
-     "ABC News live, 16 Dec 2026",
-     "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+     "AP via WRVA, 20 Dec 2026",
+     "https://www.audacy.com/newsradiowrva/news/world/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026; exchanges continue at a lower intensity, and the Strait of Hormuz remains effectively closed while the US blockades Iranian ports. Attacks on shipping keep spreading: on 16 December tankers were hit off Saudi Arabia and near Basra in Iraq, and on 17 December Iran’s Revolutionary Guards said two tankers exploded and caught fire after hitting mines in the east of the strait. The US says 25 Americans have died in the war.",
+   "summary": "US and Israeli strikes began on 28 February 2026; exchanges continue at a lower intensity, the US blockades Iranian ports, and traffic through the Strait of Hormuz is about 80% below pre-war levels, according to UKMTO. Attacks on shipping peaked on 16 December, when around seven or eight vessels were hit in the Gulf, the strait and near Basra, and more tankers were struck on 17 December. Iran is closing government offices again because of energy shortages.",
    "where": "Middle East"
   },
   {
@@ -138,12 +138,12 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "AP via ClickOrlando, 19 Dec 2026",
-     "https://www.clickorlando.com/news/world/2026/12/19/israeli-strike-kills-2-in-gaza-as-army-ramps-up-forces-in-west-bank-and-other-mideast-news/"
+     "AP via WRVA, 20 Dec 2026",
+     "https://www.audacy.com/newsradiowrva/news/world/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee"
     ],
     [
-     "Times of Israel live, 18 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-18-2026/"
+     "AP via Yahoo, 19 Dec 2026",
+     "https://ca.finance.yahoo.com/news/israeli-strike-kills-2-gaza-090210214.html"
     ],
     [
      "UN News, 10 Dec 2026",
@@ -151,7 +151,7 @@
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes; Gaza’s Health Ministry says at least 1,788 Palestinians have been killed since it began, including 39 since Gadi Eisenkot’s government took office in early December. On 19 December, health officials said an Israeli strike on the Maghazi refugee camp killed a woman and a 15-year-old girl; Israel said it targeted a Hamas militant and was reviewing the outcome. Eisenkot says he is committed to President Trump’s 20-point Gaza plan, and the two are expected to meet in Washington the following week.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes; Gaza’s Health Ministry says at least 1,788 Palestinians have been killed since it began, and AP reported at least eight killed in Israeli strikes on 19 December, including a woman and a 15-year-old girl in Maghazi camp. Health officials said a 38-day-old baby died of hypothermia on 20 December, the fourth cold-related death this winter, as most people still live in makeshift shelters. Prime Minister Eisenkot, who says he is committed to President Trump’s 20-point plan, is due to meet Trump in Florida.",
    "where": "Middle East"
   },
   {
@@ -370,20 +370,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
+     "Al Jazeera, 20 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+    ],
+    [
+     "Middle East Eye live, 20 Dec 2026",
+     "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm"
+    ],
+    [
      "Reuters via Yahoo, 18 Dec 2026",
      "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-18th-170026246.html"
-    ],
-    [
-     "Al Jazeera, 15 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse"
-    ],
-    [
-     "The National, 18 Dec 2026",
-     "https://www.thenationalnews.com/podcasts/beyond-the-headlines/2026/12/18/how-will-lebanon-manage-its-stand-off-with-hezbollah/"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Israel keeps striking targets in Lebanon, including the first Bekaa Valley strikes under Gadi Eisenkot’s government on 14 December. Hezbollah supporters have protested for more than two weeks against the referral of a Hezbollah explosives case to the Judicial Council, and Hezbollah has called a weekend rally in central Beirut. On 18 December the UN Security Council adopted a French-drafted resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027.",
+   "summary": "A Hezbollah rally in central Beirut on 20 December, outside the prime minister’s offices, drew tens of thousands (an AFP security source put it at about 200,000); leader Naim Qassem demanded the release of suspects in an explosives case, an end to the March ban on the group’s armed activity and the expulsion of the US ambassador. As supporters left, a shooting killed one person and injured 23, according to the Red Cross and security sources, and the army arrested a suspect; President Aoun rejected claims that he acts under foreign pressure. Israeli strikes continue in the south, and the UN Security Council has set out UNIFIL’s withdrawal during 2027.",
    "where": "Middle East"
   },
   {
