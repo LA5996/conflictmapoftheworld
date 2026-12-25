@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "note": "Curated items. The map also shows live earthquakes of magnitude 5.5+ from the US Geological Survey.",
  "items": [
+  {
+   "id": "cod-kinshasa-floods",
+   "title": "Deadly floods in Kinshasa",
+   "type": "flood",
+   "region": "Africa",
+   "where": "Kinshasa, DR Congo",
+   "lon": 15.31,
+   "lat": -4.33,
+   "date": "2026-12-24",
+   "summary": "Heavy rain from 21 December caused days of flooding and landslides in Congo’s capital, killing at least 115 people, authorities said on 24 December. A provincial health report said 81 of the deaths occurred on 23–24 December, at least 5,600 households were affected and 12 people were missing.",
+   "src": [
+    [
+     "AP via US News, 24 Dec 2026",
+     "https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa"
+    ]
+   ]
+  },
   {
    "id": "chn-gansu-quake",
    "title": "Deadly earthquake in Gansu, China",

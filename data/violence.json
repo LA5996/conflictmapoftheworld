@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-25",
  "note": "",
  "items": [
+  {
+   "id": "pak-peshawar-funeral",
+   "title": "Suicide bombing at funeral near Peshawar",
+   "type": "attack",
+   "region": "Asia",
+   "where": "Near Peshawar, Khyber Pakhtunkhwa, Pakistan",
+   "lon": 71.58,
+   "lat": 34.01,
+   "date": "2026-12-24",
+   "summary": "On 24 December a suicide bomber attacked a funeral ceremony near Peshawar, killing at least 12 people and injuring at least 30, Al Jazeera reported. The attack came a day after Pakistan and Afghanistan exchanged cross-border strikes.",
+   "src": [
+    [
+     "Al Jazeera, 24 Dec 2026",
+     "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan"
+    ]
+   ]
+  },
   {
    "id": "col-padilla",
    "title": "Gunmen kill at least 14 at a gathering in Cauca, Colombia",

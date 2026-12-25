@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "AP via PBS, 24 Dec 2026",
+     "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"
+    ],
+    [
+     "ABC News, 24 Dec 2026",
+     "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+    ],
+    [
      "AP via ABC News, 23 Dec 2026",
      "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296"
-    ],
-    [
-     "Al Jazeera, 23 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
-    ],
-    [
-     "AP via Times Free Press, 14 Dec 2026",
-     "https://www.timesfreepress.com/news/2026/dec/14/russia-announces-3-holiday-ceasefires-in-ukraine-warning-it-will-respond-if-kyiv-fights-on/"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "A Russian missile and drone barrage on 22–23 December, hours before the first holiday truce, killed at least 17 people across Ukraine according to Ukrainian officials cited by AP (Al Jazeera put the toll at 20 or more), including victims in Kyiv and Zaporizhzhia; a key Kyiv bridge was closed after damage, and Canada summoned Russia’s ambassador after a drone hit a Canadian diplomatic residence. A 48-hour Christmas ceasefire began on the night of 23 December, the first of three holiday truces brokered by the US (with 31 December–2 January and 6–8 January to follow). Earlier truces this year saw thousands of reported violations.",
+   "summary": "A US-brokered 48-hour Christmas ceasefire took effect late on 23 December after a Russian barrage that killed at least 17 people across Ukraine, according to Ukrainian officials cited by AP. On 24 December both sides alleged violations near the front line: Russia’s Defence Ministry claimed 346 Ukrainian breaches, while President Zelensky said Russia had launched no missiles, long-range drones or glide bombs but that front-line attacks had caused casualties. Two more truces are planned for 31 December–2 January and 6–8 January.",
    "where": "Europe"
   },
   {
@@ -86,20 +86,20 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
+     "AP via Local 10, 24 Dec 2026",
+     "https://www.local10.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/"
+    ],
+    [
+     "AP via Washington Post, 23 Dec 2026",
+     "https://www.washingtonpost.com/business/2026/12/23/mideast-lebanon-hezbollah-israel-23-december-2026/5129356c-feab-11f1-80de-af242cb53285_story.html"
+    ],
+    [
      "Just Security, 21 Dec 2026",
      "https://www.justsecurity.org/180050/early-edition-december-21-2026/"
-    ],
-    [
-     "Democracy Now!, 21 Dec 2026",
-     "https://www.democracynow.org/2026/12/21/headlines"
-    ],
-    [
-     "Khaleej Times live, 21 Dec 2026",
-     "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-21-2026"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden and have besieged Taiz since early October. The Saudi-led coalition and the Houthis are trading cross-border strikes: Houthi-run health authorities said a Saudi strike north of Sanaa on 19 December killed 10 people and injured 33, and a Houthi spokesman said the coalition carried out 146 air strikes in 24 hours. Saudi state media said a projectile hit a pier at Jazan port on 20 December, killing one worker; the coalition blamed the Houthis.",
+   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden and have besieged Taiz since early October, where officials say the Houthis are blocking medicine. The Saudi-led coalition and the Houthis are trading cross-border strikes: Saudi media said a projectile hit Jazan port on 20 December, killing a worker, the coalition said it intercepted drones over Riyadh on 23 December with no casualties, and the Houthis said new attacks, including on a power station, responded to Saudi strikes on civilian sites. Houthi authorities have reported dozens killed in coalition strikes this month.",
    "where": "Middle East"
   },
   {
@@ -138,20 +138,20 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
+     "AP via ClickOnDetroit, 24 Dec 2026",
+     "https://www.clickondetroit.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-as-christmas-celebrations-start-and-other-mideast-news/"
+    ],
+    [
      "AP via KRMG, 23 Dec 2026",
      "https://krmg.com/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
     ],
     [
      "AP via Washington Post, 23 Dec 2026",
      "https://www.washingtonpost.com/business/2026/12/23/mideast-lebanon-hezbollah-israel-23-december-2026/5129356c-feab-11f1-80de-af242cb53285_story.html"
-    ],
-    [
-     "France 24 live, 23 Dec 2026",
-     "https://france24.com/en/middle-east/20261222-live-un-raises-appeal-to-4-6-billion-in-2027-as-gazans-struggle-to-survive"
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes: Palestinian health officials said Israeli strikes killed three people in Maghazi, Nuseirat and Zawaida in central Gaza on 23 December, and AP puts the number of Palestinians killed since the ceasefire at about 1,817. UN Secretary-General Guterres said nearly 1.4 million people are living in tents and makeshift shelters through flooding and cold, with babies dying of hypothermia. Prime Minister Eisenkot and President Trump discussed Gaza in Florida on 22 December, and Trump said he would back Israeli action against Hamas.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes: health officials at Nasser Hospital said an overnight Israeli strike on a house in southern Gaza killed a husband and wife on 23–24 December, and Israel said it targeted a Hamas militant. AP puts the number of Palestinians killed since the ceasefire at about 1,817, and the UN says nearly 1.4 million people are living in tents and makeshift shelters through flooding and cold. Christmas Eve celebrations went ahead in Bethlehem’s Manger Square.",
    "where": "Middle East"
   },
   {
@@ -370,20 +370,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
-     "AP via KRMG, 23 Dec 2026",
-     "https://krmg.com/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
+     "AP via Local 10, 24 Dec 2026",
+     "https://www.local10.com/news/world/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/"
     ],
     [
      "Times of Israel live, 23 Dec 2026",
      "https://timesofisrael.com/liveblog-december-23-2026"
     ],
     [
-     "Al Jazeera, 20 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+     "AP via KRMG, 23 Dec 2026",
+     "https://krmg.com/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "Hezbollah supporters, protesting for weeks against a government push to disarm the group, blocked roads in and around Beirut on 23 December, and a large Christmas tree in central Beirut was set on fire during the protests; a rally on 20 December was followed by a shooting that killed one person. Israel struck what it called an underground Hezbollah missile plant near Janta in the Bekaa Valley on 23 December, and Prime Minister Eisenkot said Israel has no territorial aims in Lebanon. As UNIFIL prepares to withdraw during 2027, the UN has renewed calls for an international monitoring force in the south.",
+   "summary": "Hezbollah supporters have protested for weeks against a government push to disarm the group, blocking roads around Beirut on 23 December, when a large Christmas tree in central Beirut was set on fire; officials replaced it the next day, and Hezbollah announced a two-day pause in protests for Christmas. Israel struck what it called an underground Hezbollah missile plant near Janta in the Bekaa Valley on 23 December, and Prime Minister Eisenkot said Israel has no territorial aims in Lebanon. As UNIFIL prepares to withdraw during 2027, the UN has renewed calls for an international monitoring force in the south.",
    "where": "Middle East"
   },
   {
