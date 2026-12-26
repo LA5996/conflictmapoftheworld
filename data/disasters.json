@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Curated items. The map also shows live earthquakes of magnitude 5.5+ from the US Geological Survey.",
  "items": [
   {
@@ -11,11 +11,15 @@
    "lon": 15.31,
    "lat": -4.33,
    "date": "2026-12-24",
-   "summary": "Heavy rain from 21 December caused days of flooding and landslides in Congo’s capital, killing at least 115 people, authorities said on 24 December. A provincial health report said 81 of the deaths occurred on 23–24 December, at least 5,600 households were affected and 12 people were missing.",
+   "summary": "Four days of heavy rain from 21 December caused flooding and landslides in Congo’s capital, mostly in the hilly west of the city, killing at least 115 people, authorities said on 24 December; Kinshasa’s governor blamed collapsing walls, landslides and overflowing rivers. A provincial health report said at least 5,600 households were affected and 12 people were missing, and the health ministry has warned of cholera risk as more rain is forecast.",
    "src": [
     [
      "AP via US News, 24 Dec 2026",
      "https://www.usnews.com/news/world/articles/2026-12-24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa"
+    ],
+    [
+     "France 24, 25 Dec 2026",
+     "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
     ]
    ]
   },
