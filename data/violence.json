@@ -1,21 +1,46 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "note": "",
  "items": [
   {
+   "id": "tcd-lake-chad",
+   "title": "Boko Haram attack on Chadian army patrol",
+   "type": "insurgent",
+   "region": "Africa",
+   "where": "Lake Chad region near the Niger border, Chad",
+   "lon": 13.9,
+   "lat": 13.9,
+   "date": "2026-12-25",
+   "summary": "Boko Haram fighters attacked a Chadian army patrol on the border with Niger in the Lake Chad region, military officials told AFP on 25 December, saying at least 24 soldiers were killed and 114 wounded. Chad’s army acknowledged deaths and injuries on both sides without giving a toll, and other sources spoke of dozens killed.",
+   "src": [
+    [
+     "Arab News (AFP), 25 Dec 2026",
+     "https://arabnews.com/world/boko-haram-attack-in-chad-kills-patrolling-soldiers-3017788"
+    ]
+   ]
+  },
+  {
    "id": "pak-peshawar-funeral",
-   "title": "Suicide bombing at funeral near Peshawar",
+   "title": "Suicide bombing at funeral in Bara, Khyber district",
    "type": "attack",
    "region": "Asia",
-   "where": "Near Peshawar, Khyber Pakhtunkhwa, Pakistan",
-   "lon": 71.58,
-   "lat": 34.01,
+   "where": "Qambar Khel, Bara tehsil, Khyber district, Pakistan",
+   "lon": 71.47,
+   "lat": 33.92,
    "date": "2026-12-24",
-   "summary": "On 24 December a suicide bomber attacked a funeral ceremony near Peshawar, killing at least 12 people and injuring at least 30, Al Jazeera reported. The attack came a day after Pakistan and Afghanistan exchanged cross-border strikes.",
+   "summary": "On 24 December a suicide bomber struck funeral prayers in Bara tehsil of Khyber district, killing at least 27 people and injuring dozens, provincial officials said. The funeral was for a member of a local peace committee shot dead the night before; no group claimed the attack, but provincial police attributed it to the Pakistani Taliban (TTP).",
    "src": [
     [
      "Al Jazeera, 24 Dec 2026",
-     "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan"
+     "https://aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+    ],
+    [
+     "Express Tribune, 25 Dec 2026",
+     "https://tribune.com.pk/story/2647314/khyber-suicide-blast-claims-27-lives"
+    ],
+    [
+     "Dawn, 24 Dec 2026",
+     "https://dawn.com/news/2053455/at-least-27-killed-37-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"
     ]
    ]
   },
@@ -163,27 +188,6 @@
     [
      "News of Bahrain, 29 Nov 2026",
      "https://www.newsofbahrain.com/en/article/myanmar-wedding-strike-kills-21"
-    ]
-   ]
-  },
-  {
-   "id": "kwt-drones",
-   "title": "Drone attack kills two Italians in Kuwait",
-   "type": "attack",
-   "region": "Middle East",
-   "where": "Kuwait",
-   "lon": 47.98,
-   "lat": 29.37,
-   "date": "2026-11-26",
-   "summary": "Two Italian technicians working for Rheinmetall were killed when drones struck a Kuwaiti military facility on 26 November. Kuwait and Italy blamed Iran; Iran denied any involvement.",
-   "src": [
-    [
-     "Reuters via US News, 26 Nov 2026",
-     "https://www.usnews.com/news/world/articles/2026-11-26/two-italians-killed-in-iranian-drone-attack-in-kuwait-italy-says"
-    ],
-    [
-     "Al Jazeera, 27 Nov 2026",
-     "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility"
     ]
    ]
   }
