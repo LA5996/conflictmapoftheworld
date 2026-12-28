@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "",
  "items": [
   {
@@ -10,12 +10,16 @@
    "where": "Lake Chad region near the Niger border, Chad",
    "lon": 13.9,
    "lat": 13.9,
-   "date": "2026-12-25",
-   "summary": "Boko Haram fighters attacked a Chadian army patrol on the border with Niger in the Lake Chad region, military officials told AFP on 25 December, saying at least 24 soldiers were killed and 114 wounded. Chad’s army acknowledged deaths and injuries on both sides without giving a toll, and other sources spoke of dozens killed.",
+   "date": "2026-12-24",
+   "summary": "On 24 December Boko Haram fighters attacked a Chadian army patrol on the border with Niger in the Lake Chad region. A military official told AFP at least 24 soldiers were killed and 114 wounded; at the weekend the army put the toll at 56 soldiers killed and 145 wounded, according to news reports.",
    "src": [
     [
      "Arab News (AFP), 25 Dec 2026",
      "https://arabnews.com/world/boko-haram-attack-in-chad-kills-patrolling-soldiers-3017788"
+    ],
+    [
+     "Morning Star, 27 Dec 2026",
+     "https://morningstaronline.co.uk/article/world-brief-december-27"
     ]
    ]
   },
