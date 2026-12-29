@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "",
  "items": [
   {
@@ -171,27 +171,6 @@
     [
      "WORLD Radio, 4 Dec 2026",
      "https://wng.org/podcasts/friday-morning-news-december-4-2026-1796314992"
-    ]
-   ]
-  },
-  {
-   "id": "mmr-moebye",
-   "title": "Airstrike hits wedding venue in Myanmar",
-   "type": "attack",
-   "region": "Asia",
-   "where": "Moe Bye, Shan–Karenni border, Myanmar",
-   "lon": 97.0,
-   "lat": 19.75,
-   "date": "2026-11-28",
-   "summary": "A military airstrike hit a house where people were preparing a wedding for two displaced people. Witnesses told AFP around 20 were killed; a local rescue group put the toll at 21, including five children.",
-   "src": [
-    [
-     "Arab News (AFP), 28 Nov 2026",
-     "https://www.arabnews.com/world/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses-3014386"
-    ],
-    [
-     "News of Bahrain, 29 Nov 2026",
-     "https://www.newsofbahrain.com/en/article/myanmar-wedding-strike-kills-21"
     ]
    ]
   }

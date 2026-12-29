@@ -1,7 +1,32 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "",
  "items": [
+  {
+   "id": "bgd-hasina",
+   "title": "Ousted PM Hasina turned back at Bangladesh border",
+   "type": "leadership",
+   "region": "Asia",
+   "where": "Petrapole–Benapole border crossing, India/Bangladesh",
+   "lon": 88.89,
+   "lat": 23.04,
+   "date": "2026-12-28",
+   "summary": "Former prime minister Sheikh Hasina, in exile in India since the 2024 uprising and sentenced to death in absentia, tried to return to Bangladesh through the Petrapole–Benapole crossing on 28 December but said she was refused entry; Bangladeshi authorities had sealed and fortified the border, and the government says she must come back through extradition and will be arrested. Clashes involving her supporters near Gopalganj killed at least seven people and injured more than 60, police and hospital officials told Reuters.",
+   "src": [
+    [
+     "Dawn (Reuters), 29 Dec 2026",
+     "https://www.dawn.com/news/2054519/bangladesh-blocks-hasinas-return-as-violence-erupts"
+    ],
+    [
+     "Kuwait Times (Reuters), 28 Dec 2026",
+     "https://kuwaittimes.com/article/56348/top-stories/hasina-barred-from-entering-bangladesh-at-fortified-border/"
+    ],
+    [
+     "Al Jazeera, 27 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence"
+    ]
+   ]
+  },
   {
    "id": "phl-duterte",
    "title": "Philippine Senate convicts Vice President Sara Duterte",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "AP via Washington Times, 28 Dec 2026",
+     "https://www.washingtontimes.com/news/2026/dec/28/russian-strikes-ukraine-kill-four-bring-new-blackouts-ahead-planned/"
+    ],
+    [
+     "Euronews, 28 Dec 2026",
+     "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+    ],
+    [
      "AP via PBS, 27 Dec 2026",
      "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
-    ],
-    [
-     "Al Jazeera, 27 Dec 2026",
-     "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
-    ],
-    [
-     "AP via PBS, 26 Dec 2026",
-     "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russian attacks across Ukraine killed 12 people on 27 December, officials said, including four in Donetsk region, where two high-rise blocks were partly destroyed, and four in Kharkiv region; a drone also partly destroyed a Red Cross warehouse in Odesa region, and neighbouring countries reported drone incursions and crashes. The first US-brokered Christmas truce ended on 25 December and was followed within an hour by a missile attack on Kyiv that killed one person. Two more truces are planned for 31 December–2 January and 6–8 January.",
+   "summary": "Russian strikes killed four people overnight into 28 December and caused new power cuts in Kyiv, a day after attacks killed 12 across Ukraine, officials said. President Zelensky said intelligence showed Russia preparing a “new massive strike” before the second US-brokered 48-hour truce, planned from 31 December to 2 January, calling such attacks a mockery of diplomacy. The UN human rights mission says civilian casualties in Zaporizhzhia have risen sharply since June as Russian strikes concentrate on the city.",
    "where": "Europe"
   },
   {
@@ -86,20 +86,20 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
+     "Morning Star, 28 Dec 2026",
+     "https://morningstaronline.co.uk/article/world-brief-tuesday-december-29"
+    ],
+    [
+     "Times of Israel live, 28 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-28-2026/"
+    ],
+    [
      "France 24 live, 27 Dec 2026",
      "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
-    ],
-    [
-     "Times of Israel live, 27 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-27-2026/"
-    ],
-    [
-     "AP via Inquirer, 26 Dec 2026",
-     "https://www.inquirer.com/wires/ap/israeli-fire-kills-least-10-people-gaza-other-mideast-news-20261226.html"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden and have besieged Taiz since early October. On 27 December the Houthis said Saudi strikes killed 18 people at a market in Taiz, while government forces said a Houthi missile hit the site; the Houthis also said a Saudi strike elsewhere killed 11 and claimed an attack on a power station in Jeddah. Saudi Arabia said two women in Riyadh were killed on 26 December by debris from an intercepted missile it blamed on the Houthis; none of these claims could be independently verified.",
+   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden and have besieged Taiz since early October. A strike on a Taiz market on 27 December killed at least 12 people: the Houthis blamed Saudi Arabia, while Saudi Arabia and the government said Houthi rockets caused the deaths, and a government general, Hamdi Shukri, was killed in a missile strike the same day. On 28 December the Houthi-run Saba agency said a Saudi attack on the Red Sea port of Mocha killed at least 10; none of these claims could be independently verified.",
    "where": "Middle East"
   },
   {
@@ -138,20 +138,20 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "AP via Audacy, 27 Dec 2026",
-     "https://www.audacy.com/kdawn/news/world/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
+     "Democracy Now!, 28 Dec 2026",
+     "https://www.democracynow.org/2026/12/28/headlines"
     ],
     [
-     "AP via Local 10, 26 Dec 2026",
-     "https://www.local10.com/news/2026/12/26/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news/"
+     "Al Jazeera, 28 Dec 2026",
+     "https://www.aljazeera.com/middle-east/"
     ],
     [
-     "AP via KRMG, 23 Dec 2026",
-     "https://krmg.com/2026/12/23/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/"
+     "Times of Israel live, 28 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-28-2026/"
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes: Gaza’s Health Ministry says 1,844 Palestinians have been killed since it began, including at least 80 since Gadi Eisenkot became prime minister on 10 December. Israeli fire killed at least 10 people on 26 December, and on 27 December hospital staff said Israeli forces shot dead a girl in central Gaza, which Israel said it was not aware of. The UN says nearly 1.4 million people are living in tents and makeshift shelters through flooding and cold.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes: Israeli fire killed at least four Palestinians on 27 December, including an 11-year-old girl, and at least 84 have been killed since Gadi Eisenkot took office on 10 December, including 17 children, according to Gaza health officials cited by Democracy Now. Al Jazeera reported on 28 December that generators at two main hospitals had failed for lack of fuel. Israel’s military says it will reduce forces in Gaza in 2027, with the 162nd Division due to withdraw soon.",
    "where": "Middle East"
   },
   {
@@ -370,20 +370,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
+     "ABC News (Australia), 28 Dec 2026",
+     "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+    ],
+    [
+     "Times of Israel live, 28 Dec 2026",
+     "https://www.timesofisrael.com/liveblog-december-28-2026/"
+    ],
+    [
      "AP via Audacy, 27 Dec 2026",
      "https://www.audacy.com/kdawn/news/world/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
-    ],
-    [
-     "Times of Israel live, 27 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-27-2026/"
-    ],
-    [
-     "France 24 live, 27 Dec 2026",
-     "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "An Israeli strike late on 26 December in Dohet al-Hoss, about 10 km south-east of Beirut, killed Hezbollah’s chief of staff Mohammad Ali Sharaf (Bilal Abu Issa); Lebanon’s Health Ministry said three people died. Israel then struck the Bekaa Valley on 27 December after its first evacuation warning in months; Hezbollah warned of “dangerous consequences” and Iran called the killing a terrorist act. Hezbollah supporters had been blocking roads around Beirut for weeks in a power struggle with the government over disarmament, pausing to hold the commander’s funeral on 27 December.",
+   "summary": "An Israeli strike late on 26 December near Beirut killed Hezbollah’s chief of staff Mohammad Ali Sharaf (Bilal Abu Issa) and two others, according to Lebanon’s Health Ministry, and Israel has since carried out waves of strikes on the eastern Bekaa Valley, its first evacuation warnings there in months, saying it is targeting Hezbollah facilities. Hezbollah warned of “dangerous consequences”; on 28 December it said explosions in Beirut’s southern suburbs came from a fire at a shoe factory, while an Israeli military source denied striking there. Hezbollah supporters have also been blocking roads around Beirut for weeks in a power struggle with the government over disarmament.",
    "where": "Middle East"
   },
   {
