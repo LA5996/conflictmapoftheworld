@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
+     "Kyiv Independent, 29 Dec 2026",
+     "https://kyivindependent.com/russian-attacks-kill-at-least-8-injure-25-across-ukraine-over-past-day-as-strikes-hit-sumy-oblasts-energy-infrastructure/"
+    ],
+    [
+     "Al Jazeera, 29 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+    ],
+    [
      "AP via Washington Times, 28 Dec 2026",
      "https://www.washingtontimes.com/news/2026/dec/28/russian-strikes-ukraine-kill-four-bring-new-blackouts-ahead-planned/"
-    ],
-    [
-     "Euronews, 28 Dec 2026",
-     "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
-    ],
-    [
-     "AP via PBS, 27 Dec 2026",
-     "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "Russian strikes killed four people overnight into 28 December and caused new power cuts in Kyiv, a day after attacks killed 12 across Ukraine, officials said. President Zelensky said intelligence showed Russia preparing a “new massive strike” before the second US-brokered 48-hour truce, planned from 31 December to 2 January, calling such attacks a mockery of diplomacy. The UN human rights mission says civilian casualties in Zaporizhzhia have risen sharply since June as Russian strikes concentrate on the city.",
+   "summary": "Russian attacks killed at least eight people and injured 25 across Ukraine in the day to 29 December, including strikes on energy infrastructure in Sumy region, and three more died in Zaporizhzhia on 29 December; Kyiv halted most electric public transport as power ran short. The two sides are preparing to exchange about 700 prisoners of war before the second US-brokered 48-hour truce from 31 December to 2 January, while President Zelensky warns Russia is readying a massive missile strike. Finland said it shot down a Russian Kh-101 cruise missile, according to the Kyiv Independent.",
    "where": "Europe"
   },
   {
@@ -86,20 +86,20 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
+     "AP via Washington Times, 29 Dec 2026",
+     "https://www.washingtontimes.com/news/2026/dec/29/yemen-strike-kills-28-palestinian-10-year-old-killed-gaza-mideast/"
+    ],
+    [
+     "AP via CDA Press, 29 Dec 2026",
+     "https://cdapress.com/news/2026/dec/29/yemen-strike-kills-28-people-palestinian-10-year-old-killed-in-gaza-and-other-mideast-news/"
+    ],
+    [
      "Morning Star, 28 Dec 2026",
      "https://morningstaronline.co.uk/article/world-brief-tuesday-december-29"
-    ],
-    [
-     "Times of Israel live, 28 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-28-2026/"
-    ],
-    [
-     "France 24 live, 27 Dec 2026",
-     "https://france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year; Houthi forces have advanced to within about 60 km of Aden and have besieged Taiz since early October. A strike on a Taiz market on 27 December killed at least 12 people: the Houthis blamed Saudi Arabia, while Saudi Arabia and the government said Houthi rockets caused the deaths, and a government general, Hamdi Shukri, was killed in a missile strike the same day. On 28 December the Houthi-run Saba agency said a Saudi attack on the Red Sea port of Mocha killed at least 10; none of these claims could be independently verified.",
+   "summary": "Full-scale fighting resumed this year; Houthi forces seized the Red Sea port of Mokha in September, have advanced to within about 60 km of Aden and have besieged Taiz since early October. The Houthi-run Health Ministry said a strike on a district of Mokha on the evening of 28 December killed at least 28 people and blamed Saudi Arabia; a day earlier a strike on a Taiz market killed at least 12, which the Houthis blamed on Saudi Arabia and the government blamed on Houthi rockets. These claims could not be independently verified.",
    "where": "Middle East"
   },
   {
@@ -112,20 +112,20 @@
    "parties": "United States and Israel vs Iran",
    "src": [
     [
+     "AP via Washington Times, 29 Dec 2026",
+     "https://www.washingtontimes.com/news/2026/dec/29/yemen-strike-kills-28-palestinian-10-year-old-killed-gaza-mideast/"
+    ],
+    [
+     "ABC News live, 29 Dec 2026",
+     "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+    ],
+    [
      "AP via Audacy, 27 Dec 2026",
      "https://www.audacy.com/kdawn/news/world/mideast-israel-gaza-yemen-saudi-iran-27-december-2026-06b9ffa293c44917b64384025629e09f"
-    ],
-    [
-     "Gulf News live, 27 Dec 2026",
-     "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100"
-    ],
-    [
-     "Times of Israel live, 27 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-27-2026/"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026; exchanges continue at a lower intensity, the US blockades Iranian ports, and traffic through the Strait of Hormuz is about 80% below pre-war levels. UKMTO confirmed six attacks on vessels in and near the strait over the three days to 27 December, and an attack off Saudi Arabia’s Red Sea coast on 20 December was the first confirmed there since August; Iran said, without confirmation, that four tankers hit mines in Hormuz. Iran called Israel’s 26 December killing of Hezbollah’s military chief a terrorist act.",
+   "summary": "US and Israeli strikes began on 28 February 2026; exchanges continue at a lower intensity, the US blockades Iranian ports, and traffic through the Strait of Hormuz is far below pre-war levels. Iranian state media said on 29 December that three oil tankers hit naval mines in the strait, which has not been confirmed, and the US military said it struck a sea drone there on 28 December; UKMTO had confirmed six attacks on vessels in the three days to 27 December. Iranian officials condemned the US strike on Cuba on 28 December.",
    "where": "Middle East"
   },
   {
@@ -138,11 +138,11 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "Democracy Now!, 28 Dec 2026",
-     "https://www.democracynow.org/2026/12/28/headlines"
+     "AP via Washington Times, 29 Dec 2026",
+     "https://www.washingtontimes.com/news/2026/dec/29/yemen-strike-kills-28-palestinian-10-year-old-killed-gaza-mideast/"
     ],
     [
-     "Al Jazeera, 28 Dec 2026",
+     "Al Jazeera, 29 Dec 2026",
      "https://www.aljazeera.com/middle-east/"
     ],
     [
@@ -151,7 +151,7 @@
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes: Israeli fire killed at least four Palestinians on 27 December, including an 11-year-old girl, and at least 84 have been killed since Gadi Eisenkot took office on 10 December, including 17 children, according to Gaza health officials cited by Democracy Now. Al Jazeera reported on 28 December that generators at two main hospitals had failed for lack of fuel. Israel’s military says it will reduce forces in Gaza in 2027, with the 162nd Division due to withdraw soon.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes: Gaza’s Health Ministry said on 29 December that 1,851 Palestinians have been killed since it began, and hospital staff said a 10-year-old girl was shot dead in Beit Lahiya, which Israel said it was not aware of. A winter storm flooded tents in Nuseirat and other camps on 29 December, and officials warned of “extreme danger”; generators at two main hospitals had failed for lack of fuel. Israel’s military plans to reduce its forces in Gaza in 2027.",
    "where": "Middle East"
   },
   {

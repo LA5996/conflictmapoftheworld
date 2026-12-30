@@ -1,7 +1,66 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "",
  "items": [
+  {
+   "id": "cub-us-strike",
+   "title": "US airstrikes on Havana",
+   "type": "attack",
+   "region": "Americas",
+   "where": "Casablanca district, Havana, Cuba",
+   "lon": -82.33,
+   "lat": 23.15,
+   "date": "2026-12-28",
+   "summary": "Before dawn on 28 December US F-35 jets struck a naval shipyard of the Granma Military-Industrial Company in Havana; President Trump said the “limited” strike targeted a drone and missile programme he called a direct threat, without providing evidence, and said one person was injured. Cuba cut its remaining diplomatic ties with the US and expelled American diplomats, and the UN Security Council held an emergency meeting on 29 December at the request of Russia and China.",
+   "src": [
+    [
+     "AP via OPB, 28 Dec 2026",
+     "https://www.opb.org/article/2026/12/28/us-strikes-cuba-in-a-major-escalation-after-threatening-the-island-for-months/"
+    ],
+    [
+     "NBC News, 29 Dec 2026",
+     "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+    ],
+    [
+     "Al Jazeera, 28 Dec 2026",
+     "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    ]
+   ]
+  },
+  {
+   "id": "moz-niassa-church",
+   "title": "Gunmen attack church in Niassa",
+   "type": "insurgent",
+   "region": "Africa",
+   "where": "Manlia village, Niassa province, Mozambique",
+   "lon": 37.0,
+   "lat": -12.6,
+   "date": "2026-12-20",
+   "summary": "Gunmen stormed a church in Manlia village in northern Mozambique’s Niassa province during prayers on 20 December, and at least 34 people were killed, the Catholic charity Aid to the Church in Need said on 28 December, citing local church leaders; about 50 men were abducted. Local media also reported a separate deadly attack on a market in neighbouring Cabo Delgado.",
+   "src": [
+    [
+     "Reuters via US News, 29 Dec 2026",
+     "https://www.usnews.com/news/world/articles/2026-12-29/gunmen-kill-at-least-34-people-in-mozambique-church-attack-catholic-charity-says"
+    ]
+   ]
+  },
+  {
+   "id": "nga-zamfara-tungar",
+   "title": "Gunmen kill villagers in Zamfara",
+   "type": "criminal",
+   "region": "Africa",
+   "where": "Tungar Sakke, Bukkuyum district, Zamfara, Nigeria",
+   "lon": 5.9,
+   "lat": 12.1,
+   "date": "2026-12-27",
+   "summary": "Gunmen on motorcycles stormed Tungar Sakke village in Zamfara state on the evening of 27 December, shooting villagers as they fled and killing at least 18 people, a lawmaker and residents told Reuters. Armed gangs in north-west Nigeria have killed and abducted thousands of people.",
+   "src": [
+    [
+     "Reuters via Red Lake Nation News, 28 Dec 2026",
+     "https://www.redlakenationnews.com/story/2026/12/29/news/gunmen-kill-at-least-18-in-nigeria-village-lawmaker-and-residents-say/144988.html"
+    ]
+   ]
+  },
   {
    "id": "tcd-lake-chad",
    "title": "Boko Haram attack on Chadian army patrol",
