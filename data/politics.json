@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2027-01-01",
  "note": "",
  "items": [
   {
@@ -162,23 +162,6 @@
     [
      "NPR via KPBS, 5 Nov 2026",
      "https://www.kpbs.org/news/international/2026/11/04/the-world-is-reacting-to-the-democrats-sweeping-midterm-elections-victory"
-    ]
-   ]
-  },
-  {
-   "id": "srb-election",
-   "title": "Student list wins Serbian election",
-   "type": "election",
-   "region": "Europe",
-   "where": "Serbia",
-   "lon": 20.46,
-   "lat": 44.8,
-   "date": "2026-11-01",
-   "summary": "The opposition Student List, which grew out of a long protest movement, won about 53% of the vote against 39% for President Vučić’s ruling SNS.",
-   "src": [
-    [
-     "openDemocracy, 6 Nov 2026",
-     "https://www.opendemocracy.net/ten-days-of-elections-around-the-world-may-shape-future-of-climate-debate/"
     ]
    ]
   },
