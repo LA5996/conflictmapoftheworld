@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "",
  "items": [
   {
@@ -12,20 +12,20 @@
    "parties": "Russia vs Ukraine",
    "src": [
     [
-     "Reuters via US News, 31 Dec 2026",
-     "https://www.usnews.com/news/world/articles/2026-12-31/russia-accuses-ukraine-of-violating-new-year-truce-as-700-pows-are-exchanged"
+     "Reuters via US News, 1 Jan 2027",
+     "https://www.usnews.com/news/world/articles/2027-01-01/russia-kills-six-in-violation-of-ceasefire-ukraine-says"
     ],
     [
-     "Kyiv Post, 31 Dec 2026",
-     "https://www.kyivpost.com/post/94306"
+     "Kyiv Independent via Yahoo, 2 Jan 2027",
+     "https://www.yahoo.com/news/world/articles/passes-without-mass-russian-attack-050841772.html"
     ],
     [
-     "Reuters via SRN News, 31 Dec 2026",
-     "https://srnnews.com/russia-ukraine-mark-the-new-year-after-trading-accusations-of-breaking-their-truce/"
+     "The National, 1 Jan 2027",
+     "https://www.thenationalnews.com/news/europe/2027/01/01/both-sides-allege-breaches-but-no-major-attacks-in-ukraine-russia-truce/"
     ]
    ],
    "title": "Russia–Ukraine war",
-   "summary": "The second US-brokered 48-hour truce, from the night of 30 December to 2 January, largely held over New Year’s Eve with no long-range strikes reported, according to US European Command, though both sides alleged violations: Ukraine’s General Staff counted 3,940 Russian breaches in the first 21 hours, mostly drone strikes, which it said killed three civilians including a 16-year-old in Kharkiv, while Russia accused Kyiv of violating it. The two sides completed a swap of 1,400 prisoners of war, the largest of the war, on 31 December. A third truce is planned for 6–8 January, for Orthodox Christmas.",
+   "summary": "The second US-brokered 48-hour holiday truce ended at 21:01 GMT on 1 January without major air attacks on Ukrainian cities, although both sides alleged thousands of breaches: Ukraine’s General Staff counted 9,775 Russian violations, mostly drone strikes and shelling, and said six civilians were killed and 15 injured, while Russia accused Kyiv of more than 4,000. Missile alerts were declared in Kyiv minutes after it ended, and the two sides had completed a swap of 1,400 prisoners of war on 31 December. A third truce is planned for 6–8 January, for Orthodox Christmas.",
    "where": "Europe"
   },
   {
@@ -86,12 +86,12 @@
    "parties": "Houthis vs the internationally recognised government and the Saudi-led coalition",
    "src": [
     [
-     "AP via Local 10, 31 Dec 2026",
-     "https://www.local10.com/news/world/2026/12/31/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news/"
+     "AP via CP24, 1 Jan 2027",
+     "https://www.cp24.com/news/world/2027/01/01/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/"
     ],
     [
-     "AP via Local 10, 30 Dec 2026",
-     "https://www.local10.com/news/world/2026/12/30/airstrikes-reported-across-yemen-and-saudi-arabia-and-other-mideast-news/"
+     "AP via Local 10, 31 Dec 2026",
+     "https://www.local10.com/news/world/2026/12/31/al-jazeera-cameraman-killed-in-a-drone-strike-and-other-mideast-news/"
     ],
     [
      "AP via Washington Times, 29 Dec 2026",
@@ -99,33 +99,33 @@
     ]
    ],
    "title": "Yemen war",
-   "summary": "Full-scale fighting resumed this year; Houthi forces seized the Red Sea port of Mokha in September, have advanced to within about 60 km of Aden and have besieged Taiz since early October. On 31 December the Saudi-led coalition said the Houthis had begun laying drifting mines in the southern Red Sea and that it had removed 26, a day after the Houthis told Saudi Red Sea ports to evacuate. The Houthi-run Health Ministry blames Saudi Arabia for strikes that it says killed at least 28 in Mokha on 28 December and a family on 30 December; these claims could not be independently verified.",
+   "summary": "Full-scale fighting resumed this year; Houthi forces seized the Red Sea port of Mokha in September, have advanced to within about 60 km of Aden and have besieged Taiz since early October. The Houthi-run Health Ministry said strikes on 31 December and 1 January, which it blamed on Saudi Arabia, killed at least 17 people, including six in a port city in the north-west; the Saudi-led coalition says the Houthis have begun laying drifting mines in the southern Red Sea. These claims could not be independently verified.",
    "where": "Middle East"
   },
   {
    "id": "iran",
    "region": "Middle East",
-   "cat": 2,
+   "cat": 1,
    "lon": 53.5,
    "lat": 32.4,
    "since": "Feb 2026",
    "parties": "United States and Israel vs Iran",
    "src": [
     [
-     "AP via Local 10, 31 Dec 2026",
-     "https://www.local10.com/news/world/2026/12/31/un-peacekeeping-mandate-in-lebanon-ending-and-other-mideast-news/"
+     "Al Jazeera, 2 Jan 2027",
+     "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
     ],
     [
-     "Times of Israel live, 31 Dec 2026",
-     "https://www.timesofisrael.com/liveblog-december-31-2026/"
+     "Washington Post, 2 Jan 2027",
+     "https://www.washingtonpost.com/world/2027/01/01/iran-us-strikes-explosions/4bcc86e6-0635-11f2-8f0a-79edf4db0f21_story.html"
     ],
     [
-     "Jerusalem Post live, 30 Dec 2026",
-     "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-30/live-updates-919765"
+     "CNN live, 2 Jan 2027",
+     "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes?post-id=cmydnbqgn00273b6vlar89uz0"
     ]
    ],
    "title": "US–Israel war with Iran",
-   "summary": "US and Israeli strikes began on 28 February 2026; exchanges continue at a lower intensity, the US blockades Iranian ports, and traffic through the Strait of Hormuz is far below pre-war levels. Iran’s navy said on 31 December that four oil tankers exploded and caught fire near the strait, after earlier reports of tankers hitting mines; these have not been independently confirmed. Foreign Minister Araghchi said Iran is ready for war, as President Trump said he had made no decisions on renewed strikes; on 30 December Iran accused Israel of killing a senior scientist with a truck bomb.",
+   "summary": "After a months-long lull in the war that began on 28 February 2026, the US and Israel launched a new joint campaign of strikes on Iran overnight on 1–2 January 2027, with blasts reported in at least 11 cities including Tehran, Mashhad, Qom, Karaj and Isfahan; Israel said it hit commanders, missile launch sites and air defences, and US and Israeli officials told media the operation would last several days. Iranian media said senior adviser Saeed Jalili was killed and reported deaths in Mashhad, while unnamed officials told US outlets Israel tried to kill Supreme Leader Mojtaba Khamenei, which neither government has confirmed. Iran fired missiles at Israel, where about 40 people were treated for mostly minor injuries, and Saudi Arabia, Kuwait and Jordan reported intercepting missiles.",
    "where": "Middle East"
   },
   {
@@ -138,20 +138,20 @@
    "parties": "Israel vs Hamas and other Palestinian armed groups",
    "src": [
     [
-     "AP via Local 10, 30 Dec 2026",
-     "https://www.local10.com/news/world/2026/12/30/airstrikes-reported-across-yemen-and-saudi-arabia-and-other-mideast-news/"
+     "AP via Local 10, 1 Jan 2027",
+     "https://www.local10.com/news/world/2027/01/01/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/"
+    ],
+    [
+     "AP via KRMG, 1 Jan 2027",
+     "https://krmg.com/2027/01/01/israeli-strikes-kill-14-palestinians-and-other-mideast-news/"
     ],
     [
      "AP via Washington Times, 29 Dec 2026",
      "https://www.washingtontimes.com/news/2026/dec/29/yemen-strike-kills-28-palestinian-10-year-old-killed-gaza-mideast/"
-    ],
-    [
-     "Al Jazeera, 29 Dec 2026",
-     "https://www.aljazeera.com/middle-east/"
     ]
    ],
    "title": "Israel–Hamas war (Gaza)",
-   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes: health officials said an Israeli strike on Bureij camp killed two people on 30 December, and Israel said it targeted militants. Gaza’s Health Ministry said on 29 December that 1,851 Palestinians have been killed since the ceasefire began, after a 10-year-old girl was shot dead in Beit Lahiya. A winter storm has flooded tents in Nuseirat and other camps, and Israel’s military plans to reduce its forces in Gaza in 2027.",
+   "summary": "An October 2025 ceasefire stopped major fighting but not deadly strikes: health officials said Israeli strikes killed at least 18 people across Gaza on 1 January, including seven members of one family in Gaza City, and the Israeli military said it targeted Hamas and Islamic Jihad fighters. Gaza’s Health Ministry says more than 1,850 Palestinians have been killed since the ceasefire began. A winter storm has flooded tents in Nuseirat and other camps, where most of the population still lives in makeshift shelters.",
    "where": "Middle East"
   },
   {
@@ -370,20 +370,20 @@
    "parties": "Israel vs Hezbollah",
    "src": [
     [
+     "Times of Israel live, 1 Jan 2027",
+     "https://timesofisrael.com/liveblog-january-1-2027"
+    ],
+    [
      "AP via Local 10, 31 Dec 2026",
      "https://www.local10.com/news/world/2026/12/31/un-peacekeeping-mandate-in-lebanon-ending-and-other-mideast-news/"
     ],
     [
      "Times of Israel live, 31 Dec 2026",
      "https://www.timesofisrael.com/liveblog-december-31-2026/"
-    ],
-    [
-     "AP via Local 10, 30 Dec 2026",
-     "https://www.local10.com/news/world/2026/12/30/airstrikes-reported-across-yemen-and-saudi-arabia-and-other-mideast-news/"
     ]
    ],
    "title": "Israel–Hezbollah (Lebanon)",
-   "summary": "The UN peacekeeping force UNIFIL’s nearly 50-year mandate in southern Lebanon ended on 31 December, and it now has a year to wind down; Israeli troops remain in a buffer zone about 10 km deep in the south. Since killing Hezbollah’s chief of staff near Beirut on 26 December, Israel has stepped up strikes, including on a bus near Tripoli on 30 December that it said carried Hezbollah weapons. Hezbollah supporters, in a weeks-long power struggle with the government over disarmament, blocked access to the central bank in Beirut on 31 December.",
+   "summary": "The UN peacekeeping force UNIFIL’s mandate in southern Lebanon ended on 31 December, and it now has a year to wind down; Israeli troops remain in a buffer zone about 10 km deep in the south, and Israel has stepped up strikes since killing Hezbollah’s chief of staff near Beirut on 26 December. Hezbollah supporters, in a weeks-long power struggle with the government over disarmament, blocked access to the central bank in Beirut on 31 December, and the army said 24 soldiers were wounded during the New Year’s Eve protests, some by a grenade.",
    "where": "Middle East"
   },
   {
